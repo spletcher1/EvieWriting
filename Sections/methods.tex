@@ -8,6 +8,8 @@ Unless otherwise specified, flies were collected 0-1 days after eclosion, transf
 Mated flies were then sorted by sex onto all-trans retinal (500 $\mu$M ATR) SY10 medium, 20/vial, under brief CO\textsubscript{2} anesthesia. 
 Adult flies were flipped onto fresh food every 2-3 days until completion of experiments.
 Dark controls were flipped in a dark room to minimize incidental channel activation. 
+For all experiments, genetic controls were produced by crossing GAL4 stocks to white Canton-S stocks. 
+UAS-CsChrimson, UAS-GtACR1, and GAL4-ER4d were backcrossed 10 generations to the same white Canton-S stocks that were used for genetic control crosses. 
 The following stocks were used, and obtained from the Bloomington Drosophila Stock Center: white Canton-S (WCS), UAS-CsChrimson (BDSC \#55315), UAS-GtACR1 (BDSC \#92983), UAS-20X-GFP (BDSC \#32194), ER2-GAL4 (BDSC \#48343), ER4d-GAL4 (BDSC \#48487), ER2/ER4-GAL4 (BDSC \#75997), and BDSC \#39805 (broader EB).
 
 \subsection*{Optogenetic assays}
@@ -76,7 +78,7 @@ Selective slices were combined using SUM projection.
 Brightness and contrast were adjusted similarly across treatments for visualization purposes.
 
 
-\subsection*{Consumption-excretion assay}
+\subsection*{Consumption-excretion assays}
 
 Con-ex experiments were performed as previously described \citep{shell2018}, with the addition of ATR (250 $\mu$M final) to the dyed food (FD\&C Blue No. 1).
 Light-naïve flies were sorted 10/vial instead of 20/vial for overnight ATR pre-treatment, to allow for direct flipping into con-ex vials without anesthesia the following day. 
@@ -92,20 +94,20 @@ Male ER2/ER4 1-month time point was performed after 34 days in light; all others
 Blue excrement did not persist until subsequent time points. 
 Vials in which one or more flies died or became stuck during the assay were excluded from analysis.
 
-\subsection*{TAG assay}
+\subsection*{TAG assays}
 
 Three- to 5-day old flies were placed in red light rig or dark box for 1 week, then frozen at -80$^{\circ}$ C. 
 Flies were homogenized in groups of 10 (except for ER2/ER4 females, which were in groups of 5) in 150 $\mu$L PBS with 0.05\% Triton X. 
 TAG was measured using the Infinity Triglyceride reagent (Thermo Electron Corp.) 
 Ten biological replicates were analyzed. 
 
-\subsection*{Negative geotaxis assay}
+\subsection*{Negative geotaxis assays}
 
 Negative geotaxis was assayed using equipment and tracking software developed by our lab (D-Drop Deluxe and DTrack).
 Flies were maintained as in lifespans (12 V red light or 19.5-20 V green light) and given 1 week (6-8 days) or 1 month (21-34 days) of light treatment starting at 3-8 days of age, after 2-5 days of mating. 
 D-Drop does not have integrated optogenetic LEDs, making this the only behavioral assay without concurrent neuron activation/inhibition (therefore no naïve time point was included). 
 For assay, flies were anesthetized on a cold pad and individually transferred into lanes of custom 12-lane or 14-lane chambers, then placed at 25$^{\circ}$ C in ambient light or in a dark box for 10-25 minutes to recover.
-Chambers were then loaded onto the "D-Drop Deluxe," an instrument that drops, illuminates, and records videos of single chambers. 
+Chambers were then loaded onto the D-Drop Deluxe, an instrument that drops, illuminates, and records videos of single chambers. 
 Each chamber was dropped 3 consecutive times and recorded for 30 sec after each drop.
 After recording, flies were given an additional 30 sec to recover (60 total sec between drops).
 Light-treated flies were dropped under ambient light conditions, with a ring light (for recording) contributing additional light. 
@@ -114,7 +116,7 @@ Height reached by 9 sec after drop and total up distance climbed in 30 sec after
 Interaction (light $\times$ genotype) p-values were derived from 2-way ANOVAs. 
 Benjamini-Hochberg FDR correction was applied within each sex and driver and across time points and climbing metrics.
 
-\subsection*{Fly liquid-food interaction assay}
+\subsection*{Fly liquid-food interaction assays}
 
 Flies were assayed by the Fly Liquid-food Interaction Counter (FLIC) developed by our lab \citep{ro2014}. 
 
@@ -136,7 +138,7 @@ Sucrose interaction p-values were derived from the genotype $\times$ linkage (wh
 Events and median durations were analyzed similarly. 
 Benjamini-Hochberg FDR correction was applied within each sex and driver and across interaction time points. 
 
-\subsection*{Place preference assay}
+\subsection*{Place preference assays}
 
 Young light-naïve flies (< 21 days post-eclosion) were aspirated into individual lanes of a multi-lane rectangular arena (\figref{fig:arenafig}A).
 Flies were given 10 minutes to acclimate to the arena in the dark, after which one half of the transparent arena floor was illuminated for 60 min (5 sec on/5 sec off).
@@ -193,6 +195,6 @@ A separate OLS linear regression (\texttt{y ~ Treatment × Genotype}) was fit to
 Benjamini-Hochberg FDR correction was applied independently to each coefficient family (treatment, genotype, and interaction). 
 Metabolites with an interaction FDR < 0.05 were considered significant.
 Pathway enrichment was performed using the FELLA package in R, which leverages the topological structure of the KEGG metabolic network. 
-The KEGG database for Drosophila melanogaster (organism code: dme) was compiled using buildGraphFromKEGGREST, excluding global overview pathways (map01100). 
+The KEGG database for \textit{Drosophila melanogaster} (organism code: dme) was compiled using buildGraphFromKEGGREST, excluding global overview pathways (map01100). 
 Enrichment was conducted using the diffusion method, with the background defined as all metabolites in the input matrix with valid KEGG compound identifiers. 
 Pathway nodes with a diffusion p-score < 0.10 were considered enriched.

@@ -10,7 +10,7 @@
 \begin{figure}[p]
 \centering
 \includegraphics[width=\textwidth,height=.9\textheight,keepaspectratio]{Figs/DDrop_Supp.pdf}
-\caption{\textbf{DDrop supplement.} 
+\caption{\textbf{ER4d activation and broader EB inhibition do not affect climbing ability in either sex.} 
 Height reached by 9 sec after drop (top plots of each panel) and total up distance climbed in 30 sec after drop (bottom plots). 
 Interaction (light $\times$ genotype) p-values were derived from 2-way ANOVAs. 
 Benjamini-Hochberg correction was applied within each sex and driver and across time points and climbing metrics. 
@@ -29,7 +29,7 @@ Points represent average of 3 trials per individual. n = 20-24.
 
 % Caption only
 \begin{figure}[p]
-\ContinuedFloat
+%\ContinuedFloat
 \caption{\textbf{Self-administration of optogenetic activation in FLIC drives nuanced appetitive and aversive behaviors.}
 \textbf{(A, C-E)} P-values were derived from the genotype $\times$ linkage interaction term of a linear mixed model (Outcome ~ Genotype * Linkage + (1|Group), lmer) with yoked pairs modeled as a random intercept.
 \textbf{(A)} Naïve ER2>Chr flies spent less time at the S10 well per visit (left), but approached it as often as controls (right). 
@@ -72,3 +72,71 @@ Differentially expressed genes (DEGs) identified at FDR < 0.01 (Benjamini-Hochbe
 }
 \label{fig:bodyseqsupp}
 \end{figure}
+
+
+\clearpage
+% ---------------------------------------------------------------
+% Supplemental summary table. Place in Sections/supplement.tex.
+% Uses only packages already in preamble.tex (graphicx, setspace, caption).
+% If it runs past the right margin, wrap the whole table body in
+% \rotatebox{90}{...} inside a \begin{table}[p] to set it landscape.
+% ---------------------------------------------------------------
+\begin{table}[!ht]
+\centering
+\begin{singlespace}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{\textbf{Summary of all optogenetic manipulations, sexes, and measured phenotypes.}
+Arrows indicate the direction of the effect of light treatment in the experimental genotype
+relative to controls; $\uparrow$/$\downarrow$ denote effects significant after Benjamini--Hochberg
+correction, (t) denotes a nominally significant trend that did not survive correction,
+ns denotes no detectable effect, n.d.\ denotes an effect that could not be assigned because of a
+light-exposure confound, and n.t.\ denotes not tested.
+Lifespan and starvation were compared by log-rank test; con-ex, TAG, and climbing by the
+light $\times$ genotype interaction term of a two-way ANOVA; FLIC by the genotype $\times$ linkage
+interaction of a linear mixed model; arena preference by the genotype $\times$ phase interaction.
+Time points are given as na\"ive / 1 week / 1 month for con-ex and FLIC, and 1 week / 1 month
+for climbing (1 week / 5 weeks for ER4d$>$GtACR1).
+Arena entries are given as 48\,Hz / 200\,Hz (40\,Hz green for GtACR1).
+Sample sizes and exact p-values are given in the corresponding figure legends:}
+lifespan, \figref{fig:lifespanfig} and \figref{fig:lifespansupp};
+con-ex, TAG, and starvation, \figref{fig:conexfig};
+climbing, \figref{fig:ddropfig} and \figref{fig:ddropsupp};
+FLIC, \figref{fig:flicfig} and \figref{fig:flicsupp};
+arena, \figref{fig:arenafig} and \figref{fig:arenasupp};
+omics, \figref{fig:seqfig}, \figref{fig:seqfig2}, \figref{fig:bodyseqfig},
+\figref{fig:bodyseqsupp}, and \figref{fig:metabfig}.
+\label{tab:summary}
+\begin{tabular}{@{}llccccccl@{}}
+\hline
+Manipulation & Sex & Lifespan & Con-ex & TAG & Starv. & Climbing & FLIC & Arena \\
+\hline
+\multicolumn{9}{@{}l}{\textit{Activation (UAS-CsChrimson, 627\,nm)}}\\
+ER2 (\#48343)      & F & $\uparrow$ & ns/ns/ns & ns & $\downarrow$ & ns/ns & Aversive & Avoid/Avoid \\
+                   & M & $\uparrow$ & ns/ns/$\downarrow$ & $\downarrow$ & $\downarrow$ (modest) & ns/ns & n.t. & ns/ns \\
+ER4d (\#48487)     & F & $\uparrow$ (modest) & n.t. & n.t. & n.t. & ns/n.t. & Aversive/Aversive/ns & Avoid/ns \\
+                   & M & $\uparrow$ (modest) & n.t. & n.t. & n.t. & ns/n.t. & n.t. & Avoid/ns \\
+ER2/ER4 (\#75997)  & F & $\uparrow\uparrow$ & ns/(t)/ns & $\downarrow$ & $\downarrow$ & ns/$\uparrow$ & Appetitive (t) & Prefer/Prefer \\
+                   & M & $\uparrow\uparrow$ & ns/ns/ns & $\downarrow$ & $\downarrow$ & ns/ns (t) & n.t. & Prefer/Prefer \\
+Broad EB (\#39805) & F & $\uparrow$ (modest) & n.t. & n.t. & n.t. & n.t. & n.t. & n.t. \\
+                   & M & n.t. & n.t. & n.t. & n.t. & n.t. & n.t. & n.t. \\
+\hline
+\multicolumn{9}{@{}l}{\textit{Inhibition (UAS-GtACR1, 530\,nm)}}\\
+ER4d (\#48487)     & F & $\uparrow$* & n.t. & n.t. & n.t. & ns/ns & n.d. & ns/n.t. \\
+                   & M & $\uparrow$* & n.t. & n.t. & n.t. & $\uparrow$/$\uparrow$ & n.t. & ns/n.t. \\
+Broad EB (\#39805) & F & $\uparrow$ (modest)* & n.t. & n.t. & n.t. & ns/n.t. & n.t. & n.t. \\
+                   & M & n.t. & n.t. & n.t. & n.t. & ns/n.t. & n.t. & n.t. \\
+\hline
+\multicolumn{9}{@{}l}{\textit{Omics (females only, 1 week of treatment)}}\\
+\multicolumn{3}{@{}l}{ER2$>$Chr, head}      & \multicolumn{6}{l}{123 DEGs (53 up / 70 down); up: ribosome biogenesis, insulin signaling, starvation response; down: protein folding, ER stress} \\
+\multicolumn{3}{@{}l}{ER2$>$Chr, body}      & \multicolumn{6}{l}{410 DEGs (229 up / 181 down); 7 of 526 shared with head; up: V-ATPase, ion homeostasis; down: cell cycle, DNA replication/repair} \\
+\multicolumn{3}{@{}l}{ER2$>$Chr, metabolome} & \multicolumn{6}{l}{87 metabolites (40 up / 47 down, FDR $<$ 0.05); up: central carbon, kynurenine; down: nucleotides, free amino acids} \\
+\multicolumn{3}{@{}l}{ER2/ER4$>$Chr, head}  & \multicolumn{6}{l}{280 DEGs (198 up / 82 down); up: amino acid metabolism, pentose phosphate/NADPH; down: starvation response, lipid and carbohydrate catabolism} \\
+\multicolumn{3}{@{}l}{ER4d$>$GtACR1, head}  & \multicolumn{6}{l}{11 interaction DEGs (2 up / 9 down); 1,817 genes affected by green light irrespective of genotype; muted heat-shock response} \\
+\hline
+\multicolumn{9}{@{}p{0.97\textwidth}@{}}{\footnotesize *Green light shortened lifespan in all
+cohorts irrespective of genotype (by roughly 50\% in females and 33\% in males); GtACR1 flies
+outlived genetic controls within the light-treated group only.} \\
+\end{tabular}
+\end{singlespace}
+\end{table}
