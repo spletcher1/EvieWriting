@@ -7,6 +7,63 @@
 \label{fig:lifespansupp}
 \end{figure}
 
+\clearpage
+% ---------------------------------------------------------------
+% Supplemental lifespan cohort table.
+% ---------------------------------------------------------------
+\begin{table}[p]
+\centering
+\begin{singlespace}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Statistical summary of all lifespan cohorts.}
+Each row is one independent cohort. Flies of the experimental genotype (exp) were compared to genetic
+controls (ctrl) under light treatment and in constant darkness.
+PH met indicates whether the proportional-hazards assumption of the Cox model was satisfied.
+Cox ixn $p$ is the p-value of the light $\times$ genotype interaction term of the Cox proportional
+hazards model, and Cox interaction gives its direction.
+Log-rank light and log-rank dark are p-values of log-rank tests comparing exp and ctrl within the
+light-treated and dark groups, respectively; Pairwise summarizes these comparisons.
+n gives the range of sample sizes across the four groups of each cohort.}
+\label{tab:lifespan}
+\begin{tabular}{@{}llccccc p{2.9cm} p{3.4cm} p{2.0cm}@{}}
+\hline
+Genotype & Sex & \begin{tabular}[b]{@{}c@{}}PH\\met\end{tabular} & \begin{tabular}[b]{@{}c@{}}Cox\\ixn $p$\end{tabular} & \begin{tabular}[b]{@{}c@{}}Log-rank\\light\end{tabular} & \begin{tabular}[b]{@{}c@{}}Log-rank\\dark\end{tabular} & n & Cox interaction & Pairwise & Notes \\
+\hline
+\multicolumn{10}{@{}l}{\textit{Activation (UAS-CsChrimson, 627\,nm)}}\\
+ER2 (\#48343) & F & No & $<$0.0001 & $<$0.0001 & 0.0452 & 101--119 & Light favors exp (relative) & Exp longer in light; same direction in dark &  \\
+ &  & Yes & 0.4683 & 0.5172 & 0.6176 & 96--113 & Light favors exp (relative) & Exp longer in light; same direction in dark & Christi's protocol \\
+ &  & Yes & $<$0.0001 & 0.2912 & $<$0.0001 & 96--156 & Light favors exp (relative)$^\dagger$ & Exp longer in light; same direction in dark &  \\
+ & M & No & 0.0141 & $<$0.0001 & 0.0693 & 95--117 & No significant interaction$^\dagger$ & Exp shorter in light; same direction in dark & Christi's protocol \\
+ &  & No & $<$0.0001 & 0.1198 & $<$0.0001 & 98--139 & Light favors exp (relative) & No significant light genotype difference &  \\
+ER4d (\#48487) & F & Yes & 0.0094 & 0.0374 & 0.139 & 193--199 & Light favors exp (relative)$^\dagger$ & Exp longer in light; reversed vs dark &  \\
+ & M & Yes & 0.2823 & $<$0.0001 & $<$0.0001 & 181--197 & No significant interaction & No significant light genotype difference &  \\
+ER2/ER4 (\#75997) & F & No & $<$0.0001 & $<$0.0001 & 0.0175 & 186--197 & No significant interaction & No significant light genotype difference &  \\
+ &  & No & 0.0414 & $<$0.0001 & $<$0.0001 & 134--139 & Light favors exp (relative) & No significant light genotype difference & Christi's protocol \\
+ &  & Yes & $<$0.0001 & $<$0.0001 & $<$0.0001 & 173--200 & Light favors exp (relative)$^\dagger$ & Exp longer in light; no detected dark difference & Christi's protocol \\
+ & M & Yes & 0.0476 & $<$0.0001 & $<$0.0001 & 133--139 & Light favors ctrl (relative)$^\dagger$ & No significant light genotype difference &  \\
+ &  & No & $<$0.0001 & $<$0.0001 & $<$0.0001 & 164--198 & Light favors exp (relative)$^\dagger$ & Exp longer in light; reversed vs dark &  \\
+Broad EB (\#39805) & F & No & 0.0021 & 0.0012 & 0.4327 & 95--115 & Light favors exp (relative)$^\dagger$ & Exp longer in light; reversed vs dark &  \\
+\hline
+\multicolumn{10}{@{}l}{\textit{Inhibition (UAS-GtACR1, 530\,nm)}}\\
+ER4d (\#48487) & F & No & $<$0.0001 & 0.0028 & $<$0.0001 & 187--190 & No significant interaction$^\dagger$ & Exp longer in light; same direction in dark &  \\
+ &  & Yes & 0.8041 & 0.4046 & 0.6665 & 163--196 & No significant interaction & No significant light genotype difference &  \\
+ &  & No & 0.9134 & $<$0.0001 & $<$0.0001 & 152--156 & No significant interaction & Exp longer in light; same direction in dark &  \\
+ &  & Yes & 0.5348 & 0.0612 & 0.0027 & 128--134 & Light favors exp (relative)$^\dagger$ & Exp longer in light; no detected dark difference & 3 min on 1 min off \\
+ & M & Yes & 0.1068 & $<$0.0001 & 0.0143 & 153--168 & Light favors exp (relative)$^\dagger$ & Exp longer in light; no detected dark difference &  \\
+ &  & No & 0.0231 & 0.0003 & 0.8446 & 147--158 & Light favors exp (relative)$^\dagger$ & Exp longer in light; no detected dark difference &  \\
+ER2 (\#48343) & F & Yes & 0.0145 & 0.4217 & 0.0043 & 182--190 & No significant interaction$^\dagger$ & Exp shorter in light; no detected dark difference &  \\
+ &  & No & 0.338 & $<$0.0001 & $<$0.0001 & 96--136 & Light favors exp (relative)$^\dagger$ & No significant light genotype difference & Uses same genetic controls for green and red \\
+ & M & No & 0.0074 & 0.1603 & 0.0124 & 154--187 & Light favors exp (relative) & Exp longer in light; no detected dark difference &  \\
+ &  & No & 0.8571 & 0.0045 & 0.0641 & 98--134 & No significant interaction & Exp longer in light; same direction in dark & Uses same genetic controls for green and red \\
+Broad EB (\#39805) & F & No & 0.0262 & 0.0337 & 0.3191 & 133--137 & Light favors exp (relative)$^\dagger$ & Exp longer in light; same direction in dark & 17V green (Christi) \\
+\hline
+\multicolumn{10}{@{}p{\textwidth}@{}}{\scriptsize $^\dagger$Proportional-hazards violation flagged for the
+interaction term.} \\
+\end{tabular}
+\end{singlespace}
+\end{table}
+
 \begin{figure}[p]
 \centering
 \includegraphics[width=\textwidth,height=.9\textheight,keepaspectratio]{Figs/DDrop_Supp.pdf}
@@ -140,3 +197,4 @@ outlived genetic controls within the light-treated group only.} \\
 \end{tabular}
 \end{singlespace}
 \end{table}
+
