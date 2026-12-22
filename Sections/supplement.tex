@@ -10,60 +10,84 @@
 \clearpage
 % ---------------------------------------------------------------
 % Supplemental lifespan cohort table.
+% needs \usepackage{array}, \usepackage{booktabs}, \usepackage[table]{xcolor}
+% Table on one page, caption on the next, as for the supplemental figures.
 % ---------------------------------------------------------------
 \begin{table}[p]
 \centering
 \begin{singlespace}
 \scriptsize
-\setlength{\tabcolsep}{3pt}
-\caption{\textbf{Statistical summary of all lifespan cohorts.}
-Each row is one independent cohort. Flies of the experimental genotype (exp) were compared to genetic
-controls (ctrl) under light treatment and in constant darkness.
-PH met indicates whether the proportional-hazards assumption of the Cox model was satisfied.
-Cox ixn $p$ is the p-value of the light $\times$ genotype interaction term of the Cox proportional
-hazards model, and Cox interaction gives its direction.
-Log-rank light and log-rank dark are p-values of log-rank tests comparing exp and ctrl within the
-light-treated and dark groups, respectively; Pairwise summarizes these comparisons.
-n gives the range of sample sizes across the four groups of each cohort.}
-\label{tab:lifespan}
-\begin{tabular}{@{}llccccc p{2.9cm} p{3.4cm} p{2.0cm}@{}}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}llcccc r@{\;$\rightarrow$\;}l >{\raggedright\arraybackslash}m{2.2cm} cc >{\raggedright\arraybackslash}m{1.7cm} >{\raggedright\arraybackslash}m{1.8cm}@{}}
+\specialrule{0.8pt}{0pt}{0pt}
+Genotype & Sex &  & n & \begin{tabular}[c]{@{}c@{}}Log-rank\\dark\end{tabular} & \begin{tabular}[c]{@{}c@{}}Log-rank\\light\end{tabular} & \multicolumn{2}{c}{\begin{tabular}[c]{@{}c@{}}$\Delta$ dark $\rightarrow$ light\\(d)\end{tabular}} & \begin{tabular}[c]{@{}c@{}}Log-rank\\interpretation\end{tabular} & \begin{tabular}[c]{@{}c@{}}PH\\met\end{tabular} & \begin{tabular}[c]{@{}c@{}}Cox\\ixn $p$\end{tabular} & \begin{tabular}[c]{@{}c@{}}Cox\\interpretation\end{tabular} & Notes \\
 \hline
-Genotype & Sex & \begin{tabular}[b]{@{}c@{}}PH\\met\end{tabular} & \begin{tabular}[b]{@{}c@{}}Cox\\ixn $p$\end{tabular} & \begin{tabular}[b]{@{}c@{}}Log-rank\\light\end{tabular} & \begin{tabular}[b]{@{}c@{}}Log-rank\\dark\end{tabular} & n & Cox interaction & Pairwise & Notes \\
-\hline
-\multicolumn{10}{@{}l}{\textit{Activation (UAS-CsChrimson, 627\,nm)}}\\
-ER2 (\#48343) & F & No & $<$0.0001 & $<$0.0001 & 0.0452 & 101--119 & Light favors exp (relative) & Exp longer in light; same direction in dark &  \\
- &  & Yes & 0.4683 & 0.5172 & 0.6176 & 96--113 & Light favors exp (relative) & Exp longer in light; same direction in dark & Christi's protocol \\
- &  & Yes & $<$0.0001 & 0.2912 & $<$0.0001 & 96--156 & Light favors exp (relative)$^\dagger$ & Exp longer in light; same direction in dark &  \\
- & M & No & 0.0141 & $<$0.0001 & 0.0693 & 95--117 & No significant interaction$^\dagger$ & Exp shorter in light; same direction in dark & Christi's protocol \\
- &  & No & $<$0.0001 & 0.1198 & $<$0.0001 & 98--139 & Light favors exp (relative) & No significant light genotype difference &  \\
-ER4d (\#48487) & F & Yes & 0.0094 & 0.0374 & 0.139 & 193--199 & Light favors exp (relative)$^\dagger$ & Exp longer in light; reversed vs dark &  \\
- & M & Yes & 0.2823 & $<$0.0001 & $<$0.0001 & 181--197 & No significant interaction & No significant light genotype difference &  \\
-ER2/ER4 (\#75997) & F & No & $<$0.0001 & $<$0.0001 & 0.0175 & 186--197 & No significant interaction & No significant light genotype difference &  \\
- &  & No & 0.0414 & $<$0.0001 & $<$0.0001 & 134--139 & Light favors exp (relative) & No significant light genotype difference & Christi's protocol \\
- &  & Yes & $<$0.0001 & $<$0.0001 & $<$0.0001 & 173--200 & Light favors exp (relative)$^\dagger$ & Exp longer in light; no detected dark difference & Christi's protocol \\
- & M & Yes & 0.0476 & $<$0.0001 & $<$0.0001 & 133--139 & Light favors ctrl (relative)$^\dagger$ & No significant light genotype difference &  \\
- &  & No & $<$0.0001 & $<$0.0001 & $<$0.0001 & 164--198 & Light favors exp (relative)$^\dagger$ & Exp longer in light; reversed vs dark &  \\
-Broad EB (\#39805) & F & No & 0.0021 & 0.0012 & 0.4327 & 95--115 & Light favors exp (relative)$^\dagger$ & Exp longer in light; reversed vs dark &  \\
-\hline
-\multicolumn{10}{@{}l}{\textit{Inhibition (UAS-GtACR1, 530\,nm)}}\\
-ER4d (\#48487) & F & No & $<$0.0001 & 0.0028 & $<$0.0001 & 187--190 & No significant interaction$^\dagger$ & Exp longer in light; same direction in dark &  \\
- &  & Yes & 0.8041 & 0.4046 & 0.6665 & 163--196 & No significant interaction & No significant light genotype difference &  \\
- &  & No & 0.9134 & $<$0.0001 & $<$0.0001 & 152--156 & No significant interaction & Exp longer in light; same direction in dark &  \\
- &  & Yes & 0.5348 & 0.0612 & 0.0027 & 128--134 & Light favors exp (relative)$^\dagger$ & Exp longer in light; no detected dark difference & 3 min on 1 min off \\
- & M & Yes & 0.1068 & $<$0.0001 & 0.0143 & 153--168 & Light favors exp (relative)$^\dagger$ & Exp longer in light; no detected dark difference &  \\
- &  & No & 0.0231 & 0.0003 & 0.8446 & 147--158 & Light favors exp (relative)$^\dagger$ & Exp longer in light; no detected dark difference &  \\
-ER2 (\#48343) & F & Yes & 0.0145 & 0.4217 & 0.0043 & 182--190 & No significant interaction$^\dagger$ & Exp shorter in light; no detected dark difference &  \\
- &  & No & 0.338 & $<$0.0001 & $<$0.0001 & 96--136 & Light favors exp (relative)$^\dagger$ & No significant light genotype difference & Uses same genetic controls for green and red \\
- & M & No & 0.0074 & 0.1603 & 0.0124 & 154--187 & Light favors exp (relative) & Exp longer in light; no detected dark difference &  \\
- &  & No & 0.8571 & 0.0045 & 0.0641 & 98--134 & No significant interaction & Exp longer in light; same direction in dark & Uses same genetic controls for green and red \\
-Broad EB (\#39805) & F & No & 0.0262 & 0.0337 & 0.3191 & 133--137 & Light favors exp (relative)$^\dagger$ & Exp longer in light; same direction in dark & 17V green (Christi) \\
-\hline
-\multicolumn{10}{@{}p{\textwidth}@{}}{\scriptsize $^\dagger$Proportional-hazards violation flagged for the
-interaction term.} \\
+\noalign{\vskip 4pt}
+\multicolumn{13}{@{}l}{\fontsize{12}{14}\selectfont\itshape \textcolor{red!80!black}{Activation (UAS-CsChrimson, 627\,nm)}}\\
+ER2 & F & {*} & 101--119 & 0.045 & $<$0.001 & $-$3.1 & $+$6.7 & Light reverses baseline & no & $<$0.001 & Light favors exp &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 96--113 & 0.618 & 0.517 & $+$2.0 & $-$2.0 & No diff & yes & 0.468 & No ixn detected & 6 min on / 9 min off during 12:12 LD \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 96--156 & $<$0.001 & 0.291 & $-$3.8 & $+$1.8 & Baseline deficit absent under light & yes & $<$0.001 & Light favors exp &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ & M & {*} & 95--117 & 0.069 & $<$0.001 & $+$2.1 & $+$1.9 & Light extends lifespan & no & 0.014 & Light favors exp & 6 min on / 9 min off during 12:12 LD \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 98--139 & $<$0.001 & 0.120 & $+$12.9 & $-$8.9 & Baseline advantage absent under light & no & $<$0.001 & Light favors ctrl &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ER4d & F & {*} & 193--199 & 0.139 & 0.037 & $-$2.2 & $+$1.9 & Light extends lifespan & yes & 0.009 & Light favors exp &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ & M & {*} & 181--197 & $<$0.001 & $<$0.001 & $+$12.0 & $+$9.0 & Baseline diff only & yes & 0.282 & No ixn detected &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ER2/ER4 & F & {*} & 186--197 & 0.017 & $<$0.001 & $-$1.8 & $+$7.1 & Light reverses baseline & no & $<$0.001 & Light favors exp &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 134--139 & $<$0.001 & $<$0.001 & $+$4.0 & $+$12.0 & Light extends beyond baseline & no & 0.041 & Light favors exp & 6 min on / 9 min off during 12:12 LD \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 173--200 & $<$0.001 & $<$0.001 & $+$3.9 & $+$13.8 & Light extends beyond baseline & yes & $<$0.001 & Light favors exp &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ & M & {*} & 133--139 & $<$0.001 & $<$0.001 & $+$14.0 & $+$23.9 & Light extends beyond baseline & yes & 0.048 & Light favors exp & 6 min on / 9 min off during 12:12 LD \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 164--198 & $<$0.001 & $<$0.001 & $+$9.0 & $+$25.9 & Light extends beyond baseline & no & $<$0.001 & Light favors exp &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+Broad EB & F & {*} & 95--115 & 0.433 & 0.001 & $+$0.0 & $+$4.1 & Light extends lifespan & no & 0.002 & Light favors exp &  \\
+\specialrule{0.8pt}{0pt}{0pt}
+\noalign{\vskip 4pt}
+\multicolumn{13}{@{}l}{\fontsize{12}{14}\selectfont\itshape \textcolor{green!55!black}{Inhibition (UAS-GtACR1, 530\,nm)}}\\
+ER4d & F & {*} & 187--190 & $<$0.001 & 0.003 & $-$5.1 & $+$7.3 & Light reverses baseline & no & $<$0.001 & Light favors exp &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 163--196 & 0.666 & 0.405 & $+$2.1 & $+$0.0 & No diff & yes & 0.804 & No ixn detected &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 152--156 & $<$0.001 & $<$0.001 & $+$5.2 & $+$7.0 & Baseline diff only & no & 0.913 & No ixn detected &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 128--134 & 0.003 & 0.061 & $+$5.0 & $+$3.0 & Baseline advantage absent under light & yes & 0.535 & No ixn detected & 3 min on / 1 min off, 24 h/day \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ & M &  & 153--168 & 0.014 & $<$0.001 & $+$4.0 & $+$6.9 & Light extends beyond baseline & yes & 0.107 & No ixn detected &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  & {*} & 147--158 & 0.845 & $<$0.001 & $+$0.0 & $+$3.9 & Light extends lifespan & no & 0.023 & Light favors exp &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ER2 & F &  & 182--190 & 0.004 & 0.422 & $-$2.0 & $+$4.3 & Baseline deficit absent under light & yes & 0.014 & Light favors exp &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 96--136 & $<$0.001 & $<$0.001 & $-$9.9 & $-$8.9 & Baseline deficit only & no & 0.338 & No ixn detected &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ & M &  & 154--187 & 0.012 & 0.160 & $-$6.9 & $+$0.7 & Baseline deficit absent under light & no & 0.007 & Light favors exp &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+ &  &  & 98--134 & 0.064 & 0.004 & $-$3.8 & $-$2.3 & Light shortens lifespan & no & 0.857 & No ixn detected &  \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+Broad EB & F & {*} & 133--137 & 0.319 & 0.034 & $+$0.0 & $+$0.0 & Light extends lifespan & no & 0.026 & Light favors exp & 17V green \\
+\specialrule{0.8pt}{0pt}{0pt}
 \end{tabular}
 \end{singlespace}
 \end{table}
 
+% Caption only
+\begin{table}[p]
+\begin{singlespace}
+\caption{\textbf{Pairwise and interaction tests for all lifespan experiments.}
+Each row represents one independent experiment. Rows marked with an asterisk indicate experiments included in Figure 1 or Supplementary Figure 1. Pairwise comparisons were performed using log-rank tests between experimental ("exp") and control ("ctrl") genotypes within light-treated and dark-control groups. Log-rank light and log-rank dark are the p-values of these tests within the light-treated and dark groups, respectively; $\Delta$ dark $\rightarrow$ light gives the difference in median lifespan (exp minus ctrl, in days) in each condition, and Log-rank interpretation summarizes the two comparisons read together. PH met indicates whether the proportional-hazards assumption of the Cox model was satisfied. Cox ixn $p$ is the p-value of the light $\times$ genotype interaction term of the Cox proportional hazards model, and Cox interpretation gives its direction. n gives the range of sample sizes across the four groups of each cohort.}
+\label{tab:lifespan}
+\end{singlespace}
+\end{table}
+
+\clearpage
 \begin{figure}[p]
 \centering
 \includegraphics[width=\textwidth,height=.9\textheight,keepaspectratio]{Figs/DDrop_Supp.pdf}
@@ -132,12 +156,7 @@ Differentially expressed genes (DEGs) identified at FDR < 0.01 (Benjamini-Hochbe
 
 
 \clearpage
-% ---------------------------------------------------------------
-% Supplemental summary table. Place in Sections/supplement.tex.
-% Uses only packages already in preamble.tex (graphicx, setspace, caption).
-% If it runs past the right margin, wrap the whole table body in
-% \rotatebox{90}{...} inside a \begin{table}[p] to set it landscape.
-% ---------------------------------------------------------------
+
 \begin{table}[!ht]
 \centering
 \begin{singlespace}
