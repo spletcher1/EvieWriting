@@ -8,16 +8,17 @@ Second, we wanted to avoid tools that require introducing confounding factors, s
 Third, we wanted the flexibility to perform acute, cyclic, or chronic manipulations in ethologically-relevant contexts involving lifespan, behavior, and health assays. 
 To accommodate these requirements, we adopted an optogenetic \citep{govorunova2015} approach to apply different treatment paradigms, including different light-activation parameters and exposure times, to freely-moving and fully developed adults. 
 To assay lifespans, we housed flies in custom optogenetic rigs with programmable, interchangeable LED bars, accommodating different channelrhodopsins and allowing us to either activate \citep{klapoetke2014} or inhibit \citep{mohammad2017} targeted neuron populations. 
-Unless otherwise noted, flies in all treatment paradigms were exposed to light activation (40 Hz, 32\% duty cycle) during ZT 0-12 of a 12:12 light:dark cycle, beginning at 3 days post-eclosion and continuing throughout adulthood, promoting a normal circadian rhythm and restricting neuronal manipulations to periods when flies would typically be alert and interacting with their environment (\figref{fig:lifespanfig}A).
+Unless otherwise noted, flies in all treatment paradigms were exposed to light activation (40 Hz, 32\% duty cycle) during ZT 0--12 of a 12:12 light:dark (12:12 LD) cycle, beginning at 3 days post-eclosion and continuing throughout adulthood, promoting a normal circadian rhythm and restricting neuronal manipulations to periods when flies would typically be alert and interacting with their environment (\figref{fig:lifespanfig}A).
 Flies were otherwise maintained using standard husbandry conditions \citep{linford2013}. 
 In all cases, GAL4-only flies were used as genetic controls (GAL4 parent crossed to the same white Canton-S stock used for backcrossing UAS-channelrhodopsin lines).
+\hl{Phenotypes across all drivers, sexes, and assays reported here and in the supplementary figures are summarized in \mbox{\tabref{tab:summary}}.}
 
 We focused our investigation on ER2 and ER4 neurons, with particular emphasis on the ER4d subpopulation, as these are required for the perception of dead conspecifics to modulate lifespan \citep{gendron2023} and for food perception to enhance starvation resistance \citep{luo2021}. 
 When flies expressing UAS-CsChrimson \citep{klapoetke2014} in ER2 neurons (ER2>Chr) were exposed to red light during subjective day, we observed a significantly extended lifespan in both females and males compared to siblings aged in the dark (\figref{fig:lifespanfig}B). 
 This effect was not observed in genotype control flies that did not express CsChrimson, ruling out general lifespan-extending effects of red light and indicating a direct effect of neuronal activation. 
-Activation of ER4d neurons had a significant, though more modest, effect on lifespan (\figref{fig:lifespansupp}A). 
-By contrast, inhibition of ER4d neurons by exposing flies expressing the anion channelrhodopsin GtACR1 \citep{mohammad2017} (ER4d>GtACR1) to green light during subjective day produced a more pronounced lifespan extension than did activation in both females and males (\figref{fig:lifespanfig}C).
-The latter results should be interpreted with caution, however, because we observed that exposure to high-intensity green light caused a significant reduction in lifespan in all cohorts (roughly 50\% in females and 33\% in males). 
+Activation of ER4d neurons had a significant, though more modest, effect on lifespan (\figref{fig:lifespansupp}A) in females, but had no effect in males. 
+By contrast, inhibition of ER4d neurons by exposing flies expressing the anion channelrhodopsin GtACR1 \citep{mohammad2017} (ER4d>GtACR1) to green light produced a more pronounced lifespan extension in both females and males (\figref{fig:lifespanfig}C).
+The latter results should be interpreted with caution, however, as we observed that exposure to high-intensity green light caused a significant reduction in lifespan in all cohorts (roughly 50\% in females and 33\% in males). 
 Nevertheless, GtACR1 flies lived modestly but significantly longer than control flies in the light, a pattern that was not observed in the dark.
 
 The observation that activation of ER2 neurons and, to a lesser extent, ER4d neurons increased lifespan was somewhat unexpected, given that measures of ER2 and ER4 neuronal activity were both observed to be higher following exposure to dead conspecifics \citep{gendron2023}, which accelerates aging \citep{chakraborty2019}. 
@@ -72,7 +73,7 @@ Using a false discovery rate-corrected cutoff of p < 0.01, we observed that ER2/
 
 A GO analysis of the upregulated genes was dominated by metabolic pathways related to amino acid metabolism as well as pentose-phosphate- and NADPH-generating processes, with additional enrichment of biosynthetic and glycogen-metabolism-related pathways (\figref{fig:seqfig2}B). 
 We also observed an upregulation of several known lifespan-modulating genes involved in one carbon metabolism, including \textit{Cbs}, \textit{Gnmt}, \textit{Glyp}, \textit{Glys}, \textit{Nmdmc}, and \textit{Zw}. 
-In contrast to ER2 activation alone, the "response to starvation" GO term was enriched among downregulated genes  (\figref{fig:seqfig2}C) in ER2/ER4 activated flies. 
+In contrast to ER2 activation alone, the ``response to starvation'' GO term was enriched among downregulated genes  (\figref{fig:seqfig2}C) in ER2/ER4 activated flies. 
 Lipid and carbohydrate catabolism were also significantly downregulated.
 Notably, rather than recapitulating the effects of either of the previous two manipulations, or impacting a set of genes that was effectively a union of the two, the transcriptional profile of ER2/ER4-activated flies was distinct from those of both ER2 activation and ER4d inhibition, even where it impinged on similar pathways (\figref{fig:seqfig2}D-E). 
 
@@ -86,17 +87,17 @@ We therefore asked how ER2 activation, ER4d inhibition, and ER2/ER4 co-activatio
 
 Reduced nutrient intake, and homeostatic hunger drive \textit{per se}, slow aging in \textit{Drosophila} \citep{pletcher2002,weaver2023a}, and GO analyses of differentially-expressed genes in flies with activated ER2 and ER2/ER4 neurons identified pathways indicative of altered nutrient state and metabolism. 
 We therefore asked whether the effects of neuronal activation might include changes in feeding that indicate a hunger state or that underlie the observed transcriptional differences. 
-To assay for feeding changes, we measured the volume of food intake using a consumption-excretion ("con-ex") assay \citep{shell2018}. 
+To assay for feeding changes, we measured the volume of food intake using a consumption-excretion (``con-ex'') assay \citep{shell2018}. 
 Flies were placed on food containing a blue dye tracer for 24 hours under the same light regime used for lifespan assays, after which we quantified the amount of dye deposited on vial walls.  
-Because flies can behaviorally and physiologically adapt to chronic neuron manipulation \citep{weaver2023a}, we tested "light-naïve" flies (those entering light for the first time) as well as flies that had been pre-treated with light for one week or one month, to evaluate changes over a significant portion of the lifespan. 
+Because flies can behaviorally and physiologically adapt to chronic neuron manipulation \citep{weaver2023a}, we tested ``light-na\"ive'' flies (those entering light for the first time) as well as flies that had been pre-treated with light for one week or one month, to evaluate changes over a significant portion of the lifespan. 
 
 We found no clear evidence that activation of ER2 neurons alone or ER2/ER4 neurons in combination produces consistent changes in food consumption. 
 Except for males of advanced age, ER2 neuron activation resulted in no significant effects on feeding.
-Naïve male and female ER2>Chr flies excreted amounts of blue dye statistically indistinguishable from genetic controls (\figref{fig:conexfig}A, left panels for each sex). 
+Na\"ive male and female ER2>Chr flies excreted amounts of blue dye statistically indistinguishable from genetic controls (\figref{fig:conexfig}A, left panels for each sex). 
 After one week of light pre-treatment, individuals from the same cohort of flies were randomly distributed among new vials and tested again (\figref{fig:conexfig}A, center panels). 
 We again observed no light-driven changes in feeding by ER2>Chr males or females. 
 Following a month of light pre-treatment, males, but not females, exhibited a significant reduction of feeding, as evidenced by a statistically significant interaction effect (\figref{fig:conexfig}A, right). 
-There were also no consistent effects of ER2/ER4 neuron activation on feeding, as the interaction term was not statistically significant for males or females that were light-naïve (\figref{fig:conexfig}B, left panels for each sex) or given one week (\figref{fig:conexfig}B, center) or one month 
+There were also no consistent effects of ER2/ER4 neuron activation on feeding, as the interaction term was not statistically significant for males or females that were light-na\"ive (\figref{fig:conexfig}B, left panels for each sex) or given one week (\figref{fig:conexfig}B, center) or one month 
 (\figref{fig:conexfig}B, right) of pre-treatment.
 We observed a nominally significant increase in ER2/ER4-activated female feeding after one week (p = 0.041), but this effect did not survive correction for multiple comparisons.
 These results suggest that ER2 and ER2/ER4 activation do not robustly regulate feeding. 
@@ -116,9 +117,9 @@ Together, these findings indicate that EB neuron activation can alter lipid stor
 
 Ring neurons have established roles in locomotor control \citep{buhl2021,kottler2019}, so we next asked whether an evoked motor assay might reveal differences among neural manipulations that measures of baseline feeding, TAG storage, and starvation resistance did not.
 To assess this, we tested negative geotaxis, a stereotyped climbing response widely used to measure locomotor performance and neuromuscular function in \textit{Drosophila} \citep{rhodenizer2008, jones2009}.
-Flies were assayed using our custom "D-Drop" platform, which drops a chamber containing multiple single-fly lanes and uses video tracking to quantify several characteristics of flies' subsequent climbing behavior. 
+Flies were assayed using our custom ``D-Drop'' platform, which drops a chamber containing multiple single-fly lanes and uses video tracking to quantify several characteristics of flies' subsequent climbing behavior. 
 To gauge climbing speed and overall robustness, we focused on maximum height reached 9 sec after drop and total upward distance climbed over 30 sec. 
-As the D-Drop apparatus cannot provide optogenetic stimulation during trials, light-naïve flies were omitted from these assays and only pre-treated flies were used. 
+As the D-Drop apparatus cannot provide optogenetic stimulation during trials, light-na\"ive flies were omitted from these assays and only pre-treated flies were used. 
 ER2>Chr flies of neither sex exhibited a significant genotype $\times$ light interaction for either metric after one week or one month of activation (\figref{fig:ddropfig}A), instead displaying a typical decline with age. 
 ER2/ER4 activation likewise produced no detectable effect after one week of pre-treatment in either sex (\figref{fig:ddropfig}B, left panel for each sex). 
 After one month of pre-treatment, however, female ER2/ER4>Chr flies outperformed controls in both height at 9 sec and total upward distance (\figref{fig:ddropfig}B). Males showed a modest decrease in climbing ability (Total Up p = 0.045), but this effect did not survive multiple testing correction.  
@@ -148,22 +149,22 @@ Because standard husbandry conditions are relatively benign and homogeneous, how
 We therefore next asked whether these manipulations differ in valence, reasoning that their attractive or aversive properties might clarify the functional logic by which EB circuits influence lifespan.
 
 We first measured valence using the FLIC assay, which permits flies to associate optogenetic stimulation with self-initiated interactions with liquid food at a defined well \citep{ro2014}. 
-In this paradigm, individual flies were presented with a choice between a water well and a 10\% sucrose well, and closed-loop optogenetic stimulation (red light for CsChrimson or green light for GtACR1) was triggered selectively by physical contact with the sucrose food (measured as "interactions"; \eh{see Methods}). 
-Each "trigger" fly was paired with a yoked control that received identical light stimulation determined solely by the behavior of the trigger fly, without relationship to its own feeding behavior (\figref{fig:flicfig}A). 
+In this paradigm, individual flies were presented with a choice between a water well and a 10\% sucrose well, and closed-loop optogenetic stimulation (red light for CsChrimson or green light for GtACR1) was triggered selectively by physical contact with the sucrose food (measured as ``interactions''; \eh{see Methods}). 
+Each ``trigger'' fly was paired with a yoked control that received identical light stimulation determined solely by the behavior of the trigger fly, without relationship to its own feeding behavior (\figref{fig:flicfig}A). 
 This design allowed us to ask whether activation or inhibition of specific EB neuron populations altered the perceived reward value of the sucrose-associated food while accounting for non-associative consequences of light exposure (increased hunger, for example). 
-As with our behavioral assays, we performed these experiments both in light-naïve flies and in flies pre-exposed to light for one week or one month. 
+As with our behavioral assays, we performed these experiments both in light-na\"ive flies and in flies pre-exposed to light for one week or one month. 
 Because FLIC data can be used to extract several features of feeding behavior, it allowed us to assess the valence of each manipulation using multiple behavioral dimensions. 
-Each FLIC signal over threshold was scored as an "interaction" with the liquid food, and these data were further parsed into the number of discrete well visits ("events") and the duration of those visits ("median duration") \citep{weaver2023b}. 
+Each FLIC signal over threshold was scored as an ``interaction'' with the liquid food, and these data were further parsed into the number of discrete well visits (``events'') and the duration of those visits (``median duration'') \citep{weaver2023b}. 
 Increased sucrose interactions, more frequent visits, or longer visit durations were interpreted as evidence of positive valence, whereas rapid abandonment of the trigger well or subsequent avoidance was taken to indicate negative valence. 
 Due to the sophistication and limited throughput of this assay, and because our transcriptomic analyses were performed in females, we restricted this component of our study to females to enable direct comparison between observed valence and underlying transcriptional states.
 
 Again, we first tested ER2 activation, prompted by the observation that ER2>Chr animals exhibited transcriptomic signatures consistent with nutrient stress and starvation-like state changes. 
 We reasoned that activation of ER2 neurons might be negatively valenced or might alter the motivational salience of a nutritive stimulus, respectively. 
-Indeed, light-naïve ER2>Chr trigger flies showed a marked reduction in interactions with the sucrose well relative to yoked controls, indicating that contact with the trigger well was strongly aversive despite the inherent attractiveness of sucrose (\figref{fig:flicfig}B, left). 
+Indeed, light-na\"ive ER2>Chr trigger flies showed a marked reduction in interactions with the sucrose well relative to yoked controls, indicating that contact with the trigger well was strongly aversive despite the inherent attractiveness of sucrose (\figref{fig:flicfig}B, left). 
 This effect was accompanied by a significant reduction in event duration (\figref{fig:flicsupp}A, left), suggesting that flies rapidly disengaged from the well once stimulation was triggered. 
 Notably, however, ER2>Chr flies did not reduce the number of visits to the sucrose well, implying that ER2 activation did not simply condition avoidance of the well itself (\figref{fig:flicsupp}A, right). 
 Instead, these data suggest a more acute aversive state that promotes premature disengagement while leaving repeated approach behavior largely intact. 
-This trend remained evident after one week (\figref{fig:flicfig}B; p = 0.035 uncorrected) and one month (\figref{fig:flicfig}B, right) of light pre-treatment, indicating that the negative valence associated with ER2 activation does not substantially diminish with chronic exposure.
+Although the effect was not detectable after one week (\figref{fig:flicfig}B, center) of light pre-treatment, it was again evident after one month (\figref{fig:flicfig}B, right), indicating that the negative valence associated with ER2 activation does not abate with chronic exposure.
 
 Because the transcriptional profile induced by ER2 activation was associated with genes involved in starvation response, we considered whether the aversive effect of ER2 stimulation might obscure a parallel increase in motivation to feed. 
 In principle, if ER2 activation enhanced food drive while simultaneously imposing negative valence, then the immediate aversive response of trigger flies could preclude increased sucrose consumption. 
@@ -179,24 +180,24 @@ Although trigger flies expressing GtACR1 in ER4d neurons displayed aversion to t
 Thus, under these conditions, the FLIC assay could not distinguish the effects of ER4d inhibition from the effects of light exposure.
 
 Given these limitations, we instead used activation as an alternative means of probing the behavioral state associated with this population. 
-In light-naïve flies, ER4d activation produced a behavioral signature resembling that of ER2 activation: trigger flies had fewer interactions with the sucrose well (\figref{fig:flicfig}C, left; uncorrected p = 0.05), made shorter visits (\figref{fig:flicsupp}D, left), and showed no reduction in the number of visits (\figref{fig:flicsupp}D, right). 
+In light-na\"ive flies, ER4d activation produced a behavioral signature resembling that of ER2 activation: trigger flies had fewer interactions with the sucrose well (\figref{fig:flicfig}C, left; uncorrected p = 0.05), made shorter visits (\figref{fig:flicsupp}D, left), and showed no reduction in the number of visits (\figref{fig:flicsupp}D, right). 
 Thus, as with ER2 stimulation, ER4d activation appeared to promote rapid disengagement from the trigger well rather than suppressing repeated approach. 
 This aversive effect persisted after one week of pre-treatment (\figref{fig:flicfig}C, center) but was no longer evident after one month of chronic light exposure (\figref{fig:flicfig}C, right), suggesting that, unlike the response to ER2 activation, the negative valence associated with ER4d activation attenuates over time.
 
 We next asked how flies respond when ER2 and ER4 neurons are activated simultaneously. 
 Based on the aversive effects of activating either ER2 or ER4d alone, one might expect combined activation to produce a similar or even stronger negative response. 
-Instead, ER2/ER4 activation in light-naïve flies increased the number of interactions with the sucrose well (\figref{fig:flicfig}D, left; uncorrected p = 0.020). Although median visit duration was unchanged (\figref{fig:flicsupp}E, left), the frequency of visits increased (\figref{fig:flicsupp}E, right), indicating that stimulation reinforced engagement with the trigger-associated food source. 
+Instead, ER2/ER4 activation in light-na\"ive flies increased the number of interactions with the sucrose well (\figref{fig:flicfig}D, left; uncorrected p = 0.020). Although median visit duration was unchanged (\figref{fig:flicsupp}E, left), the frequency of visits increased (\figref{fig:flicsupp}E, right), indicating that stimulation reinforced engagement with the trigger-associated food source. 
 The lack of a similar response in yoked controls (\figref{fig:flicfig}D, \figref{fig:flicsupp}D) argues against a global food-seeking response to activation, suggesting instead that experimental flies form a positive association with the trigger well.
 ER2/ER4-activated trigger flies continued to interact more with the sucrose well than their yoked controls after one week and one month of pre-treatment; however, at these later time points, there was no longer a significant (at p < 0.05) genotype $\times$ light effect (\figref{fig:flicfig}D, center and right, respectively), perhaps due to an increase in among-fly variance.
-Nevertheless, ER2/ER4 flies showed a trend toward greater attraction to the well than controls at these later time points (p = 0.06–0.1).  
+Nevertheless, ER2/ER4 flies showed a trend toward greater attraction to the well than controls at these later time points (p = 0.06--0.1).  
  
 Together, these data indicate that simultaneous activation of ER2 and ER4 neurons produces a state consistent with positive valence, in contrast to the aversive effects observed when either population is activated alone.
 
 \subsection*{EB valence is shaped by context, sex, and circuit composition}
 To test whether the valence effects observed in the FLIC generalized beyond a feeding context, we assayed place preference in a rectangular multi-lane arena in which one half of each lane was illuminated and the other remained dark. 
 Unlike the closed-loop FLIC, this open-loop design delivered light on a pre-programmed schedule regardless of fly position, dissociating valence from sucrose contact or response-contingent stimulation.
-Flies were observed during a 10-min dark acclimation period ("Baseline") followed by a 60-min light treatment period ("Illumination") of 5 sec on/5 sec off.
-Light-naïve flies of both sexes were tested, and each manipulation was evaluated at two stimulation frequencies (48 Hz to mimic FLIC conditions, and 200 Hz) to further gauge generalizability. 
+Flies were observed during a 10-min dark acclimation period (``Baseline'') followed by a 60-min light treatment period (``Illumination'') of 5 sec on/5 sec off.
+Light-na\"ive flies of both sexes were tested, and each manipulation was evaluated at two stimulation frequencies (48 Hz to mimic FLIC conditions, and 200 Hz) to further gauge generalizability. 
 
 The positive valence of ER2/ER4 co-activation generalized cleanly. 
 Both sexes significantly preferred the illuminated side during treatment, an effect observed at both 48 Hz (\figref{fig:arenafig}B) and 200 Hz (\figref{fig:arenasupp}A), indicating that the appetitive state reflects a stable property of the ER2/ER4-activated circuit rather than an artifact of a particular assay or stimulation regime. 
@@ -208,10 +209,10 @@ Thus, the arena revealed a sex-dependent valence for ER2 activation.
 
 By contrast, the FLIC findings for ER4d manipulation did not generalize robustly. 
 ER4d>GtACR1 and control flies showed indistinguishable side biases (females preferring illumination, males avoiding it; \figref{fig:arenasupp}C), so although the open-loop design removed the light-startle confound, it did not permit an unambiguous valence assignment. 
-ER4d activation, which had been aversive for naïve flies in the FLIC, produced variable behavior in the arena. 
+ER4d activation, which had been aversive for na\"ive flies in the FLIC, produced variable behavior in the arena. 
 ER4d activation produced an aversive shift in both sexes at 48 Hz (\figref{fig:arenafig}D), although the effect was stronger in males, which preferred the unlit side. 
 Females preferred the lit side of the arena, but this preference was weaker in ER4-activated flies than in genetic controls.
-Neither sex exhibited a significant place preference at 200 Hz (\figref{fig:arenasupp}D, left).
+Neither sex exhibited a place preference that significantly differed from controls at 200 Hz (\figref{fig:arenasupp}D).
 The absence of a stable signature across conditions suggests that ER4d neurons act in a more context-sensitive or modulatory fashion than ER2 or ER2/ER4.
 
 %% try this:
