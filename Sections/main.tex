@@ -54,10 +54,12 @@ Hierarchical clustering revealed that samples from flies with activated ER2 neur
 Despite a stringent threshold, we observed that one week of ER2 neuron activation drove broad but pathway-enriched changes in the head. 
 Gene Ontology (GO) analysis of upregulated genes revealed enrichment for ribosome biogenesis and rRNA processing, insulin signaling, and response to starvation (\figref{fig:seqfig}B). 
 Downregulated genes were enriched for protein folding and ER stress response pathways (\figref{fig:seqfig}C). 
-Together, these results suggest that activation of ER2 neurons induces a distinct metabolic state in the head, characterized by altered nutrient signaling and reduced ER stress. 
+These results demonstrate that activation of ER2 neurons produces a distinct transcriptional response in the head. Because enrichment of a GO term among up- or downregulated genes does not by itself show that the corresponding process is more or less active, we interpret these terms through individual genes whose regulation is understood. 
 Notably, many of the differentially-expressed genes have been implicated in aging biology, with several known to modulate aging directly. 
-For example, we observed the upregulation of multiple genes consistent with dampened insulin-like signaling (e.g., \textit{foxo}, \textit{Thor} (encoding d4E-BP), \textit{InR}, \textit{dilp6}) \citep{partridge2010}; upregulation of autophagy-related genes such as \textit{Atg101} \citep{guo2019}; upregulation of \textit{ImpL2}, an IIS antagonist which has been linked to lifespan extension \citep{alic2011}; and higher levels of \textit{Cbs}, which encodes the rate-limiting enzyme in the transsulfuration pathway and increases lifespan \citep{kabil2011}. 
-Together, these results demonstrate that short-term, part-time activation (12L/12D) of a few dozen ER2 neurons drives significant changes in multiple aging-, nutrient-, and stress-response pathways. 
+For example, the seven ``response to starvation'' genes induced by ER2 activation were \textit{Adgf-A}, \textit{foxo}, \textit{Ilp6}, \textit{Thor} (encoding d4E-BP), \textit{Myc}, \textit{Kr-h1}, and \textit{InR}. 
+\textit{Thor} and \textit{InR} are commonly induced when insulin signaling is low \citep{puig2003,junger2003,puig2005}\citep{partridge2010}. 
+We also observed upregulation of the autophagy-related gene \textit{Atg101} \citep{guo2019} and higher levels of \textit{Cbs}, which encodes the rate-limiting enzyme in the transsulfuration pathway and increases lifespan \citep{kabil2011}, whereas \textit{ImpL2}, an IIS antagonist which has been linked to lifespan extension \citep{alic2011}, was downregulated. 
+Together, these results demonstrate that short-term, part-time activation (12L/12D) of a few dozen ER2 neurons drives significant changes in the expression of genes annotated to multiple aging-, nutrient-, and stress-response pathways. 
 
 Following one week of ER4d silencing, far fewer changes in gene expression could be attributed to ER4d inhibition (\figref{fig:seqfig}D), although such changes were likely masked by remarkably potent independent effects of green light exposure. 
 As observed for the ER2 data, sample-based clustering grouped biological replicates as more closely related to each other than to samples from all other treatments, demonstrating reproducibility. 
@@ -74,18 +76,27 @@ Using a false discovery rate-corrected cutoff of p < 0.01, we observed that ER2/
 A GO analysis of the upregulated genes was dominated by metabolic pathways related to amino acid metabolism as well as pentose-phosphate- and NADPH-generating processes, with additional enrichment of biosynthetic and glycogen-metabolism-related pathways (\figref{fig:seqfig2}B). 
 We also observed an upregulation of several known lifespan-modulating genes involved in one carbon metabolism, including \textit{Cbs}, \textit{Gnmt}, \textit{Glyp}, \textit{Glys}, \textit{Nmdmc}, and \textit{Zw}. 
 In contrast to ER2 activation alone, the ``response to starvation'' GO term was enriched among downregulated genes  (\figref{fig:seqfig2}C) in ER2/ER4 activated flies. 
-Lipid and carbohydrate catabolism were also significantly downregulated.
-Notably, rather than recapitulating the effects of either of the previous two manipulations, or impacting a set of genes that was effectively a union of the two, the transcriptional profile of ER2/ER4-activated flies was distinct from those of both ER2 activation and ER4d inhibition, even where it impinged on similar pathways (\figref{fig:seqfig2}D-E). 
+Of the seven ``response to starvation'' genes induced by ER2 activation, however, only \textit{Thor} changed significantly in the opposite direction under ER2/ER4 activation, so the enrichment of this term among genes repressed by ER2/ER4 activation rests largely on different genes. 
+Genes annotated to lipid and carbohydrate catabolism were also over-represented among downregulated genes.
 
-\subsection*{EB ring neurons modulate nutrient-state signaling without corresponding behavioral and physiological outputs}
-Manipulations of ER2 and ER4d neurons alone and in combination produced markedly divergent transcriptional profiles in head tissues (\figref{fig:seqfig2}C-D). 
+To compare the three manipulations directly, we asked how the genes whose expression was significantly altered by one manipulation were affected by the other two, using the genotype $\times$ light interaction terms estimated within each experiment (\figref{fig:seqsupp}; Table~SX). 
+Fold changes of the 123 genes whose expression was altered by ER2 activation were uncorrelated with the fold changes of those genes following ER2/ER4 activation and also following ER4d inhibition (r = 0.07 and 0.05). The same was true of the 280 genes altered by ER2/ER4 activation (r = $-$0.10 under ER2 activation and 0.07 under ER4d inhibition). 
+For each comparison, 41--59\% of genes changed in the same direction, which is statistically indistinguishable from the 50\% expected by chance (permutation test, p = 0.44--0.96). 
+This conclusion does not depend on selecting genes by significance. Across all of the roughly 10,400 genes measured in both activation experiments, standardized interaction effects were also uncorrelated (r = $-$0.10, within the range of $-$0.18 to 0.19 obtained by permutation), and they were also uncorrelated when ER4d inhibition was compared with ER2 activation (r = 0.03) and with ER2/ER4 activation (r = $-$0.06). 
+Our results are unlikely to reflect low statistical power, because the same comparison detected shared effects where they should exist. The response to red light in control flies, which do not express CsChrimson, was positively correlated between the two red-light experiments (r = 0.52 and 0.40), with 80--84\% of light-responsive genes changing in the same direction. 
+Of the 121 ER2-altered genes that were measured in both experiments, 68 (56\%) showed some evidence of also being affected by ER2/ER4 activation (unadjusted p < 0.05), compared with an average of 20\% in random sets of 121 genes matched for expression level, and 49 of these 68 changes in expression were in the opposite direction. 
+These included \textit{Thor}, which was induced by ER2 activation and repressed by ER2/ER4 activation, as well as a group of proteostasis genes (\textit{Manf}, \textit{SsR$\beta$}, \textit{ergic53}, \textit{twr}, and \textit{Fkbp14}) that were repressed by ER2 activation and induced by ER2/ER4 activation. 
+Thus, rather than simply recapitulating the effects of either of the previous two manipulations, simultaneous activation of ER2 and ER4 affected expression of a partly shared set of genes and most often stimulated changes in different directions. 
+
+\subsection*{EB ring neurons alter the expression of nutrient-signaling genes without corresponding behavioral and physiological outputs}
+Manipulations of ER2 and ER4d neurons alone and in combination produced distinct transcriptional responses in head tissues (\figref{fig:seqfig2}D-E; \figref{fig:seqsupp}). 
 This is at odds with a strict application of the I1-FFL circuit model \citep{ishimoto2020}, which would predict that these three interventions ultimately converge on a common downstream state. Our data are instead consistent with functionally distinct activity patterns across ER2 and ER4 populations encoding different interpretations of sensory stimuli or internal physiological signals, in keeping with the ellipsoid body's established role as an integrative center. 
 If each manipulation imposes a distinguishable internal state, we reasoned that those differences might be reflected not only in gene expression but also in the behavioral or physiological programs those states normally coordinate.
 We therefore asked how ER2 activation, ER4d inhibition, and ER2/ER4 co-activation affected feeding, energy storage and mobilization, and organismal performance, phenotypes expected to track changes in nutrient state, motivational drive, and overall physiological condition.
 
 %\subsection*{Feeding behavior does not explain nutrient-state transcriptional signatures}
 
-Reduced nutrient intake, and homeostatic hunger drive \textit{per se}, slow aging in \textit{Drosophila} \citep{pletcher2002,weaver2023a}, and GO analyses of differentially-expressed genes in flies with activated ER2 and ER2/ER4 neurons identified pathways indicative of altered nutrient state and metabolism. 
+Reduced nutrient intake, and homeostatic hunger drive \textit{per se}, slow aging in \textit{Drosophila} \citep{pletcher2002,weaver2023a}, and GO analyses of differentially-expressed genes in flies with activated ER2 and ER2/ER4 neurons identified over-representation of genes annotated to nutrient-signaling and metabolic processes. 
 We therefore asked whether the effects of neuronal activation might include changes in feeding that indicate a hunger state or that underlie the observed transcriptional differences. 
 To assay for feeding changes, we measured the volume of food intake using a consumption-excretion (``con-ex'') assay \citep{shell2018}. 
 Flies were placed on food containing a blue dye tracer for 24 hours under the same light regime used for lifespan assays, after which we quantified the amount of dye deposited on vial walls.  
@@ -104,14 +115,16 @@ These results suggest that ER2 and ER2/ER4 activation do not robustly regulate f
 
 %\subsection*{Lipid stores and starvation resistance do not correlate with transcriptional signatures of ER2 and ER2/ER4 activation}
 
-If the starvation-like transcriptional signature induced by ER2 activation reflects a true nutrient-deprived physiological state, we might expect flies to exhibit hallmarks of nutrient deprivation, including reduced triglyceride (TAG) stores as well as altered starvation resistance and activity levels. 
-After one week of ER2 activation to match RNA-seq treatment, TAG levels were unchanged in females but significantly reduced in males (\figref{fig:conexfig}C), whereas ER2/ER4 activation significantly reduced TAG in both sexes (\figref{fig:conexfig}D), contrary to the observed decrease in starvation-response genes. 
+We refer to the over-representation of ``response to starvation'' genes among those induced by ER2 activation as a starvation-like transcriptional state. 
+If this transcriptional pattern reflects a similar physiological state, we might expect flies to exhibit hallmarks of nutrient deprivation, including reduced triglyceride (TAG) stores as well as altered starvation resistance and activity levels. 
+After one week of ER2 activation to match RNA-seq treatment, TAG levels were unchanged in females but significantly reduced in males (\figref{fig:conexfig}C), whereas ER2/ER4 activation significantly reduced TAG in both sexes (\figref{fig:conexfig}D), contrary to what the over-representation of starvation-response genes among downregulated genes might suggest. 
 We then examined whether TAG differences predicted survival under nutrient deprivation. 
 Flies of both sexes were pre-treated with light for one week to match TAG assay conditions before being flipped onto 2\% agar, a hydrating but non-nutritive medium. 
 Females of both genotypes were more sensitive to starvation than controls (\figref{fig:conexfig}E-F, left panels). 
+Starvation resistance was thus reduced in females by both activation paradigms, even though starvation-annotated genes were enriched among induced genes after ER2 activation and among repressed genes after ER2/ER4 activation. 
 In males, starvation outcomes diverged despite overlapping effects on TAG: ER2>Chr males were only modestly sensitized to starvation compared to their dark controls, an effect driven by a long tail in control survival. By contrast, ER2/ER4>Chr males were significantly sensitized (\figref{fig:conexfig}E-F, right panels). 
 That starvation sensitivity was not associated with reduced TAG was especially notable in ER2>Chr females, in which longevity extension and starvation-associated transcriptional signatures occurred without detectable TAG depletion; nevertheless, they were accompanied by reduced starvation resistance. 
-Together, these findings indicate that EB neuron activation can alter lipid storage and starvation resistance in ways not explained by food intake and not simply predicted by inferred nutrient state, suggesting that neural activation influences nutrient-state signaling independent of canonical metabolic and physiological outputs.
+Together, these findings indicate that EB neuron activation can alter lipid storage and starvation resistance in ways not explained by food intake and not simply predicted by transcriptional patterns, suggesting that neural activation alters the expression of nutrient-signaling genes independent of canonical metabolic and physiological outputs.
 
 \subsection*{Negative geotaxis reveals delayed, sex-specific effects of ring neuron manipulation}
 
@@ -158,8 +171,8 @@ Each FLIC signal over threshold was scored as an ``interaction'' with the liquid
 Increased sucrose interactions, more frequent visits, or longer visit durations were interpreted as evidence of positive valence, whereas rapid abandonment of the trigger well or subsequent avoidance was taken to indicate negative valence. 
 Due to the sophistication and limited throughput of this assay, and because our transcriptomic analyses were performed in females, we restricted this component of our study to females to enable direct comparison between observed valence and underlying transcriptional states.
 
-Again, we first tested ER2 activation, prompted by the observation that ER2>Chr animals exhibited transcriptomic signatures consistent with nutrient stress and starvation-like state changes. 
-We reasoned that activation of ER2 neurons might be negatively valenced or might alter the motivational salience of a nutritive stimulus, respectively. 
+Again, we first tested ER2 activation, prompted by the observation that ER2>Chr animals exhibited the starvation-like transcriptional state described above. 
+We reasoned that activation of ER2 neurons might be negatively valenced or might alter the motivational salience of a nutritive stimulus. 
 Indeed, light-na\"ive ER2>Chr trigger flies showed a marked reduction in interactions with the sucrose well relative to yoked controls, indicating that contact with the trigger well was strongly aversive despite the inherent attractiveness of sucrose (\figref{fig:flicfig}B, left). 
 This effect was accompanied by a significant reduction in event duration (\figref{fig:flicsupp}A, left), suggesting that flies rapidly disengaged from the well once stimulation was triggered. 
 Notably, however, ER2>Chr flies did not reduce the number of visits to the sucrose well, implying that ER2 activation did not simply condition avoidance of the well itself (\figref{fig:flicsupp}A, right). 
@@ -222,19 +235,19 @@ Together, these findings argue that EB ring neurons do not make fixed, additive 
 
 \subsection*{ER2 neuron activation remodels metabolism in peripheral tissues}
 Finally, to examine how EB neuron manipulation in the brain influences gene expression and physiology in the periphery, we performed bulk RNA-sequencing and metabolomic profiling on headless bodies of female flies. 
-We focused on ER2-activated flies to determine whether the strong starvation-response program observed in heads would manifest in the periphery. 
+We focused on ER2-activated flies to determine whether the over-representation of starvation-response genes observed in heads would also be seen in the periphery. 
 Body donors were reared and collected the same way as head donors. 
 Bodies were separated from heads using a sieve, and five bodies were collected for each of five samples. 
 Again, using DESeq2 to identify genes with a significant genotype (CsChrimson, control) $\times$ light (yes, no) interaction, we identified 229 upregulated and 181 downregulated genes in peripheral tissues (experiment-wise p-value < 0.01) (\figref{fig:bodyseqsupp}A). 
 Strikingly, the peripheral transcriptional response was nearly completely distinct from that observed in the head, with only 7 of 526 differentially-expressed genes shared between compartments (\figref{fig:bodyseqfig}A), indicating that ER2 activation drove tissue-specific transcriptional programs. 
 
-Despite the disparity in response genes, downregulated processes were consistent with the starvation-like transcriptional profile in heads, as ER2 activation drove peripheral downregulation of genes involved in cell cycle progression and DNA synthesis and repair (\figref{fig:bodyseqfig}B). 
-These included replication factors \textit{PolA2}, \textit{Cdc45}, and the Cdt1 ortholog \textit{dup} \citep{whittaker2000}; mitotic regulators \textit{Cdk1}, \textit{twe} (Cdc25), and \textit{fzy} (Cdc20); kinetochore and centrosome components \textit{Mis12}, \textit{Sas-4} (CENPJ), and \textit{spd-2} (Cep192); and DNA repair factors \textit{RecQ5}, \textit{Mlh1}, and \textit{Pms2}. Chromatin remodeling and transcriptional factors were likewise downregulated, indicating a shift away from proliferative states. 
+Despite the disparity in response genes, genes downregulated in the periphery were enriched for terms related to cell cycle progression and DNA synthesis and repair (\figref{fig:bodyseqfig}B). 
+These included replication factors \textit{PolA2}, \textit{Cdc45}, and the Cdt1 ortholog \textit{dup} \citep{whittaker2000}; mitotic regulators \textit{Cdk1}, \textit{twe} (Cdc25), and \textit{fzy} (Cdc20); kinetochore and centrosome components \textit{Mis12}, \textit{Sas-4} (CENPJ), and \textit{spd-2} (Cep192); and DNA repair factors \textit{RecQ5}, \textit{Mlh1}, and \textit{Pms2}. Chromatin remodeling and transcriptional factors were likewise downregulated. 
 
 By contrast, we did not observe an upregulation of canonical stress- or starvation-response genes in bodies. 
-Instead, the peripheral response was characterized by electrochemical homeostasis and organellar acidification (\figref{fig:bodyseqfig}C). 
+Instead, genes upregulated in the periphery were enriched for terms related to electrochemical homeostasis and organellar acidification (\figref{fig:bodyseqfig}C). 
 Among the most significantly upregulated genes were more than a dozen vacuolar H$^{+}$-ATPase subunits and accessory factors, including \textit{Vha16-1}, \textit{Vha68-2}, \textit{Vha44}, \textit{VhaAC45}, \textit{VhaSFD}, \textit{Vha26}, \textit{VhaAC39-1}, \textit{Vha55}, \textit{Vha100-2}, and \textit{ATP6AP2}. 
-This V-ATPase program was not accompanied by the upregulation of autophagy or trafficking pathways. 
+We did not detect enrichment of autophagy or trafficking terms among the upregulated genes. 
 We also noted the upregulation of three inwardly rectifying potassium channels (\textit{Irk1}, \textit{Irk2}, and \textit{Irk3}), as well as an enrichment of lipid-associated processes, including genes involved in fatty acid synthesis (\textit{ACC}) and ether phospholipid synthesis (\textit{Agps}). 
 Notably, we also observed inductions of \textit{Sam-S} and \textit{Gnmt}, indicating changes in methionine flux.
 

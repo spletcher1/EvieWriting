@@ -78,8 +78,8 @@
 Ten heads were collected per sample. 
 Differentially expressed genes (DEGs) identified at FDR < 0.01 (Benjamini--Hochberg correction) using DESeq2 R package. 
 \textbf{(A)} DEGs downregulated (left) and upregulated (right) by ER2 activation (ER2>Chr). 
-\textbf{(B)} Top 15 GO Biological Processes upregulated by ER2 activation. 
-\textbf{(C)} Top 11 GO Biological Processes downregulated by ER2 activation. 
+\textbf{(B)} Top 15 GO Biological Process terms over-represented among genes upregulated by ER2 activation. 
+\textbf{(C)} Top 11 GO Biological Process terms over-represented among genes downregulated by ER2 activation. 
 \textbf{(D)} DEGs driven by ER4d inhibition (ER4d>GtACR1). 
 }
 \label{fig:seqfig}
@@ -88,14 +88,15 @@ Differentially expressed genes (DEGs) identified at FDR < 0.01 (Benjamini--Hochb
 \begin{figure}[p]
 \centering
 \includegraphics[width=\textwidth,height=.9\textheight,keepaspectratio]{Figs/Seq_Fig2.pdf}
-\caption{\textbf{ER2/ER4 activation shares little transcriptomic overlap with ER2 activation or ER4d inhibition.} Bulk RNA-seq data from whole heads of female flies treated with light for 1 week. 
+\caption{\textbf{ER2/ER4 activation produces a transcriptional response distinct from those of ER2 activation and ER4d inhibition.} Bulk RNA-seq data from whole heads of female flies treated with light for 1 week. 
 Ten heads were collected per sample. 
 Heatmap shows differentially expressed genes (DEGs) identified at FDR < 0.01 (Benjamini--Hochberg correction) using DESeq2 R package. 
 \textbf{(A)} DEGs downregulated (left) and upregulated (right) by ER2/ER4 activation (ER2/ER4>Chr). 
-\textbf{(B)} Top 15 GO Biological Processes upregulated by ER2/ER4 activation. 
-\textbf{(C)} Top 7 GO Biological Processes downregulated by ER2/ER4 activation. 
+\textbf{(B)} Top 15 GO Biological Process terms over-represented among genes upregulated by ER2/ER4 activation. 
+\textbf{(C)} Top 7 GO Biological Process terms over-represented among genes downregulated by ER2/ER4 activation. 
 \textbf{(D)} Overlap between upregulated head genes in all 3 manipulations. 
 \textbf{(E)} Overlap between downregulated head genes in all 3 manipulations.
+Up- and downregulated genes were compared separately in (D) and (E), so genes regulated in opposite directions by two manipulations do not appear in the overlaps (see \figref{fig:seqsupp} and Table~SX).
 }
 \label{fig:seqfig2}
 \end{figure}
@@ -103,7 +104,7 @@ Heatmap shows differentially expressed genes (DEGs) identified at FDR < 0.01 (Be
 \begin{figure}[p]
 \centering
 \includegraphics[width=\textwidth,height=.9\textheight,keepaspectratio]{Figs/Con-Ex_and_TAG_Fig.pdf}
-\caption{\textbf{ER2 and ER2/ER4 activation dissociates nutrient-state signaling from behavioral and physiological outputs.} \textbf{(A--D)} Interaction (light $\times$ genotype) p-values derived from 2-way ANOVAs. 
+\caption{\textbf{ER2 and ER2/ER4 activation alters the expression of nutrient-signaling genes without corresponding behavioral and physiological outputs.} \textbf{(A--D)} Interaction (light $\times$ genotype) p-values derived from 2-way ANOVAs. 
 Benjamini--Hochberg correction was applied within each sex and driver, and across time points for con-ex. 
 Female ER2/ER4 TAG points represent 5 flies; all others represent 10 flies. 
 \textbf{(A)} ER2-GAL4 con-ex. ER2-activated females were indistinguishable from controls. 
@@ -185,8 +186,10 @@ Bulk RNA-seq data were acquired from headless bodies of female ER2-GAL4 flies tr
 5 bodies collected per sample. 
 Differentially expressed genes (DEGs) identified at FDR < 0.01 (Benjamini--Hochberg correction) using DESeq2 R package. 
 \textbf{(A)} Overlap between all DEGs observed in ER2-activated heads (purple) and bodies (green). Table indicates direction of differential expression of shared genes.
-\textbf{(B)} Top 15 peripheral GO Biological Processes downregulated by ER2 activation. 
-\textbf{(C)} Top 15 peripheral GO Biological Processes upregulated by ER2 activation. 
+%R2.3 [2:F8B] response: Item 3
+\textbf{(B)} Top 15 GO Biological Process terms over-represented among genes downregulated in the periphery by ER2 activation. 
+%R2.3 [2:F8C] response: Item 3
+\textbf{(C)} Top 15 GO Biological Process terms over-represented among genes upregulated in the periphery by ER2 activation. 
 }
 \label{fig:bodyseqfig}
 \end{figure}
@@ -204,4 +207,21 @@ Red light treatment separates ER2>Chr flies from all 3 control conditions.
 \textbf{(D)} KEGG pathway enrichment of significantly altered metabolites (FELLA). Dot color and x-axis indicate statistical significance ($-\log_{10}(p)$).
 }
 \label{fig:metabfig}
+\end{figure}
+
+\begin{figure}[p]
+    \centering
+    \includegraphics[width=\textwidth,height=.9\textheight,keepaspectratio]{Figs/Seq_Supp.pdf}
+    \caption{\textbf{ER2 activation, ER2/ER4 activation, and ER4d inhibition produce distinct transcriptional responses in the head.} 
+    Bulk RNA-seq data from whole heads of female flies treated with light for 1 week. 
+    Ten heads were collected per sample. 
+    Heatmap shows the genotype $\times$ light interaction (log2 fold change) term following each manipulation (columns) for the 392 genes that were differentially expressed under at least one manipulation (rows; FDR < 0.01, Benjamini-Hochberg correction). 
+    Genes are grouped by the manipulation under which they were differentially expressed: ER2 activation only (n = 102), both ER2 and ER2/ER4 activation (n = 21), ER2/ER4 activation only (n = 258), and ER4d inhibition (n = 11, one of which was also differentially expressed under ER2/ER4 activation). 
+    Although it is not shown, one gene that was differentially expressed under ER2/ER4 activation was also in the ER4d inhibition group.
+    Within each group, genes are ordered from the largest increase to the largest decrease in expression following the respective manipulation. 
+    Gray bars indicate genes whose transcriptions were not detected in an experiment. 
+    Genes that were differentially expressed under one manipulation showed no consistent change under the others, and 15 of the 21 genes shared by the two activation paradigms changed in opposite directions. 
+    Values for each gene are given in Table~SX. 
+    }
+    \label{fig:seqsupp}
 \end{figure}
