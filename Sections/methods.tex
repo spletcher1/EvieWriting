@@ -123,7 +123,7 @@ Flies were assayed by the Fly Liquid-food Interaction Counter (FLIC) developed b
 Two-choice FLIC Drosophila Feeding Monitors (DFMs, Sable Systems International, model DFMV3) were used, with one well containing 10\% sucrose (w/v) in DI water and the other containing DI water alone. 
 Each DFM contained 6 chambers, and genotypes were mixed within DFMs, although 2- or 3-way yoked pairing was maintained across neighboring chambers.
 Flies were anesthetized on a cold pad, aspirated into chambers, and given a few minutes to recover before recording began. 
-Interactions were recorded for 6 hours between ZT 3 and 11 to avoid crepuscular feeding peaks.
+Feeding interactions were defined as described previously \citep{ro2014}, and recorded for 6 hours between ZT 3 and 11 to avoid crepuscular feeding peaks. 
 DFMs were staged in enclosed environments maintained at 25$^{\circ}$ C.
 
 Flies were allowed to mate for 2-6 days before sorting onto ATR, and started light treatment (or aging in dark box) at 3-7 days post-eclosion. 
@@ -135,7 +135,7 @@ Data were pooled from three replicates and analyzed using R code developed in-ho
 Flies with no feeding signal, or whose baseline signal was unstable, were omitted from analysis. 
 If a "trigger" fly engaged in 0 sucrose well interactions, both it and its yoked control were omitted from analysis. 
 Sucrose interaction p-values were derived from the genotype $\times$ linkage (where linkage = trigger fly or yoked control) interaction term of a linear mixed model (Interactions ~ Genotype * Linkage + (1|Group), lmer) with yoked pairs modeled as a random intercept.
-Events and median durations were analyzed similarly. 
+Events and median durations were analyzed similarly. Events were grouped using a 1 sec event gap.
 Benjamini-Hochberg FDR correction was applied within each sex and driver and across interaction time points. 
 
 \subsection*{Place preference assays}
@@ -176,6 +176,19 @@ Differentially expressed genes (padj < 0.01) were separated into upregulated and
 Enrichment significance was assessed with a Benjamini-Hochberg FDR adjusted p-value cutoff of 0.05 and a q-value cutoff of 0.2. 
 Redundant GO terms were collapsed using clusterProfiler's simplify function with a semantic similarity cutoff of 0.7. 
 Rather than retaining the most statistically significant term in each cluster, we retained the most specific term, defined as the term with the greatest number of ancestors in the GO Biological Process hierarchy.
+
+
+\subsection*{Comparison of transcriptional responses across manipulations}
+
+To compare manipulations gene by gene, we used the genotype $\times$ light interaction of each gene, estimated separately within each experiment with the model described above. 
+For these comparisons, the raw counts of each experiment were refitted in Python using PyDESeq2 (v. 0.5.2) \citep{muzellec2023} with the same pre-filter and model, which reproduced the log2 fold changes obtained with DESeq2. 
+For the genes that were differentially expressed under one manipulation (padj < 0.01), we compared their interaction log2 fold changes with those of the same genes in each of the other experiments, using the Pearson correlation coefficient and the percentage of genes that changed in the same direction. 
+Because co-regulated genes are not independent, we tested whether this percentage differed from 50\% by permutation. 
+A linear model with one mean for each combination of genotype and light condition was fitted to the log2-transformed normalized counts of the second experiment, and its residuals were permuted across the 20 samples 5,000 times, which preserves the correlations among genes while removing treatment effects. 
+The interaction was recalculated for each permutation, and the observed percentage was compared with the resulting null distribution in a two-sided test. 
+To compare two experiments without pre-selecting genes by significance, we calculated the Pearson correlation between the standardized interaction effects (Wald statistics) across all genes measured in both and then obtained the range expected in the absence of shared effects from 1,000 permutations of the same kind. 
+To ask whether genes that were differentially expressed under one manipulation were more likely than random genes to be affected by a second manipulation, we counted those with an unadjusted p < 0.05 in the second experiment and compared this number with that in 2,000 random sets of the same number of genes, matched for expression level in the second experiment. 
+As a positive control for the ability of these comparisons to detect shared effects, we applied them to the response to red light in control flies. 
 
 \subsection*{Metabolomics data acquisition, processing, and statistical analysis}
 
