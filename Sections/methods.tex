@@ -46,8 +46,9 @@ Due to the high frequency of census taking, starvation flies were not kept in an
 
 \subsection*{Survivorship analysis}
 
-For lifespan and starvation survival analysis, we performed pairwise comparisons of dark and light-treated survivorship curves using the DLife software \citep{linford2013} and R. 
+For lifespan and starvation survival analysis, we performed pairwise comparisons of experimental and control genotypes within light-treated and dark-control groups using the DLife software \citep{linford2013}, R, and Python. 
 P-values were obtained by log-rank analysis of color-coordinated pairs in \figref{fig:lifespanfig} and \figref{fig:conexfig}.
+To test whether the effect of light on survival depended on genotype, we fitted Cox proportional-hazards models to each experiment, separately for each sex, with genotype, light condition, and their interaction as terms (reference levels: genetic control and dark). Interaction p-values are from likelihood-ratio tests comparing models with and without the interaction term. The proportional-hazards assumption was assessed for each term using scaled Schoenfeld residuals with rank-transformed time, and was considered met when $p \geq 0.05$ for all three terms. Models were fitted in Python using lifelines (v0.30.0).
 
 \subsection*{Brain dissections}
 

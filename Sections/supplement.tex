@@ -1,5 +1,82 @@
 \section*{Supplementary Figures}
 
+\begin{table}[!ht]
+\centering
+\begin{singlespace}
+\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{\textbf{Summary of phenotypes reported in Results and Supplementary Figures.}
+Entries show the effects of light treatment in the specified driver/UAS-channelrhodopsin
+combination relative to genetic controls.
+$\uparrow$/$\downarrow$: direction of change. For survivorship assays, this reflects our
+interpretation of the pairwise dark and light comparisons considered together;
+elsewhere, an up/down arrow indicates the direction of the interaction term, i.e. the
+change in experimental flies relative to the change in genetic controls.
+$\downarrow$Prefer (in Arena): preferred the lit side, but less than controls did.
+$\dagger$: nominally significant, but not after Benjamini--Hochberg correction
+(where applicable; see figure legends).
+$\ddagger$: baseline survivorship advantage in the dark, lost under light.
+ns: no detectable effect.
+Confounded: control flies were also startled by the light.
+Em dash (---): not tested.
+Results below rule in FLIC cells correspond to na\"ive time points only.
+``Omics'' refers to transcriptomic data unless stated otherwise.
+In the omics rows, ``Up'' and ``Down'' list GO terms over-represented among upregulated or downregulated genes.
+Sample sizes, statistical analysis details, and p-values are given in corresponding
+figure legends.}
+\label{tab:summary}
+\begin{tabular}{@{}llccccccc@{}}
+\specialrule{0.8pt}{0pt}{0pt}
+\begin{tabular}[c]{@{}c@{}}Manipulation\end{tabular} & \begin{tabular}[c]{@{}c@{}}Sex\end{tabular} & \begin{tabular}[c]{@{}c@{}}Lifespan\end{tabular} & \begin{tabular}[c]{@{}c@{}}Con-ex\\\textit{\scriptsize na\"ive/1wk/1mo}\end{tabular} & \begin{tabular}[c]{@{}c@{}}TAG\end{tabular} & \begin{tabular}[c]{@{}c@{}}Starv.\end{tabular} & \begin{tabular}[c]{@{}c@{}}Climbing\\\textit{\scriptsize early/late}\end{tabular} & {\setlength{\arrayrulewidth}{0.2pt}\begin{tabular}[c]{@{}c@{}}FLIC\\\textit{\scriptsize na\"ive/1wk/1mo}\\[1pt]\arrayrulecolor{black!60}\hline\arrayrulecolor{black}\noalign{\vskip 1pt}\textit{\scriptsize visits/duration}\end{tabular}} & \begin{tabular}[c]{@{}c@{}}Arena\\\textit{\scriptsize 48/200\,Hz}\end{tabular} \\
+\specialrule{0.8pt}{0pt}{0pt}
+\noalign{\vskip 4pt}
+\multicolumn{9}{@{}l}{\fontsize{12}{14}\selectfont\itshape \textcolor{red!80!black}{Activation (UAS-CsChrimson, 627\,nm)}}\\
+\rule[-0.75ex]{0pt}{3.0ex}ER2        & F & $\uparrow$ & ns/ns/ns & ns & $\downarrow$ & ns/ns & {\setlength{\arrayrulewidth}{0.2pt}\begin{tabular}[c]{@{}c@{}}Avoid/ns/Avoid\\[1pt]\arrayrulecolor{black!60}\hline\arrayrulecolor{black}\noalign{\vskip 1pt}ns/$\downarrow$\end{tabular}} & Avoid/Avoid \\
+\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
+\rule[-0.75ex]{0pt}{3.0ex}           & M & $\uparrow$ & ns/ns/$\downarrow$ & $\downarrow$ & $\downarrow$$^{\ddagger}$ & ns/ns & --- & ns/ns \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+\rule[-0.75ex]{0pt}{3.0ex}ER4d       & F & $\uparrow$ & --- & --- & --- & $\uparrow$$^{\dagger}$/ns & {\setlength{\arrayrulewidth}{0.2pt}\begin{tabular}[c]{@{}c@{}}Avoid$^{\dagger}$/Avoid/ns\\[1pt]\arrayrulecolor{black!60}\hline\arrayrulecolor{black}\noalign{\vskip 1pt}ns/$\downarrow$\end{tabular}} & $\downarrow$Prefer/ns \\
+\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
+\rule[-0.75ex]{0pt}{3.0ex}           & M & ns & --- & --- & --- & $\uparrow$$^{\dagger}$/ns & --- & Avoid/ns \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+\rule[-0.75ex]{0pt}{3.0ex}ER2/ER4    & F & $\uparrow$ & ns/$\uparrow$$^{\dagger}$/ns & $\downarrow$ & $\downarrow$ & ns/$\uparrow$ & {\setlength{\arrayrulewidth}{0.2pt}\begin{tabular}[c]{@{}c@{}}Prefer$^{\dagger}$/ns/ns\\[1pt]\arrayrulecolor{black!60}\hline\arrayrulecolor{black}\noalign{\vskip 1pt}$\uparrow$/ns\end{tabular}} & Prefer/Prefer \\
+\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
+\rule[-0.75ex]{0pt}{3.0ex}           & M & $\uparrow$ & ns/ns/ns & $\downarrow$ & $\downarrow$$^{\ddagger}$ & ns/$\downarrow$$^{\dagger}$ & --- & Prefer/Prefer \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+\rule[-0.75ex]{0pt}{3.0ex}Broad EB   & F & $\uparrow$ & --- & --- & --- & --- & --- & --- \\
+\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
+\rule[-0.75ex]{0pt}{3.0ex}           & M & --- & --- & --- & --- & --- & --- & --- \\
+\specialrule{0.8pt}{0pt}{0pt}
+\noalign{\vskip 4pt}
+\multicolumn{9}{@{}l}{\fontsize{12}{14}\selectfont\itshape \textcolor{green!55!black}{Inhibition (UAS-GtACR1, 530\,nm)}}\\
+\rule[-0.75ex]{0pt}{3.0ex}ER4d       & F & $\uparrow$ & --- & --- & --- & $\downarrow$$^{\dagger}$/ns & {\setlength{\arrayrulewidth}{0.2pt}\begin{tabular}[c]{@{}c@{}}confounded/---/---\\[1pt]\arrayrulecolor{black!60}\hline\arrayrulecolor{black}\noalign{\vskip 1pt}ns/ns\end{tabular}} & (40\,Hz) ns/--- \\
+\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
+\rule[-0.75ex]{0pt}{3.0ex}           & M & $\uparrow$ & --- & --- & --- & $\uparrow$/$\uparrow$ & --- & (40\,Hz) ns/--- \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+\rule[-0.75ex]{0pt}{3.0ex}Broad EB   & F & $\uparrow$ & --- & --- & --- & ns/ns & --- & --- \\
+\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
+\rule[-0.75ex]{0pt}{3.0ex}           & M & --- & --- & --- & --- & ns/ns & --- & --- \\
+\specialrule{0.8pt}{0pt}{0pt}
+\noalign{\vskip 4pt}
+\multicolumn{9}{@{}l}{\fontsize{12}{14}\selectfont\itshape {Omics (females only, 1 week of treatment)}}\\
+\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{\textit{\scriptsize Significant changes}} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{\textit{\scriptsize GO Biological Processes}} \\
+\cmidrule{4-9}
+\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{ER2$>$Chr, head} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{123 DEGs (53 up / 70 down)} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{\textbf{Up}: ribosome biogenesis, insulin signaling, starvation response\newline \textbf{Down}: protein folding, ER stress} \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{ER2$>$Chr, body} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{410 DEGs (229 up / 181 down); 7 of 526 shared with head} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{\textbf{Up}: V-ATPase, ion homeostasis\newline \textbf{Down}: cell cycle, DNA replication/repair} \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{ER2$>$Chr, body metabolome} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{87 metabolites (40 up / 47 down, FDR $<$ 0.05)} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{\textbf{Up}: central carbon, kynurenine\newline \textbf{Down}: nucleotides, free amino acids} \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{ER2/ER4$>$Chr, head} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{280 DEGs (198 up / 82 down)} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{\textbf{Up}: amino acid metabolism, pentose phosphate/NADPH\newline \textbf{Down}: starvation response, lipid and carbohydrate catabolism} \\
+\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
+\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{ER4d$>$GtACR1, head} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{11 interaction DEGs (2 up / 9 down)} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{Muted heat-shock response} \\
+\specialrule{0.8pt}{0pt}{0pt}
+\end{tabular}
+\end{singlespace}
+\end{table}
+
+\clearpage
+
 \begin{figure}[p]
 \centering
 \includegraphics[width=\textwidth,height=.9\textheight,keepaspectratio]{Figs/Lifespan_Supp.pdf}
@@ -9,11 +86,7 @@
 
 \clearpage
 
-% ---------------------------------------------------------------
-% Supplemental lifespan cohort table.
-% needs \usepackage{array}, \usepackage{booktabs}, \usepackage[table]{xcolor}
-% Table on one page, caption on the next, as for the supplemental figures.
-% ---------------------------------------------------------------
+
 \begin{table}[p]
 \centering
 \begin{singlespace}
@@ -102,19 +175,22 @@ n gives the range of sample sizes across the four groups of each cohort.}
 
 
 \clearpage
+% Image only
 \begin{figure}[p]
 \centering
 \includegraphics[width=\textwidth,height=.9\textheight,keepaspectratio]{Figs/Seq_Supp.pdf}
+\end{figure}
+
+% Caption only
+\begin{figure}[p]
 \caption{\textbf{ER2 activation, ER2/ER4 activation, and ER4d inhibition produce distinct transcriptional responses in the head.} 
 Bulk RNA-seq data from whole heads of female flies treated with light for 1 week. 
 Ten heads were collected per sample. 
 Heatmap shows the genotype $\times$ light interaction (log2 fold change) term following each manipulation (columns) for the 392 genes that were differentially expressed under at least one manipulation (rows; FDR < 0.01, Benjamini--Hochberg correction). 
 Genes are grouped by the manipulation under which they were differentially expressed: ER2 activation only (n = 102), both ER2 and ER2/ER4 activation (n = 21), ER2/ER4 activation only (n = 258), and ER4d inhibition (n = 11, one of which was also differentially expressed under ER2/ER4 activation). 
-Although it is not shown, one gene that was differentially expressed under ER2/ER4 activation was also in the ER4d inhibition group.
 Within each group, genes are ordered from the largest increase to the largest decrease in expression following the respective manipulation. 
-Gray bars indicate genes whose transcriptions were not detected in an experiment. 
-Genes that were differentially expressed under one manipulation showed no consistent change under the others, and 15 of the 21 genes shared by the two activation paradigms changed in opposite directions. 
-Values for each gene are given in \tabref{tab:seqcomp}. 
+Gray cells indicate genes whose transcripts were not detected in an experiment, or whose annotations were inconsistent across experiments. 
+Genes that were differentially expressed under one manipulation showed no consistent change under the others, and 15 of the 21 genes shared by the two activation paradigms changed in opposite directions.  
 }
 \label{fig:seqsupp}
 \end{figure}
@@ -188,92 +264,5 @@ Differentially expressed genes (DEGs) identified at FDR $<$ 0.01 (Benjamini--Hoc
 \end{figure}
 
 
-\clearpage
 
-\begin{table}[!ht]
-\centering
-\begin{singlespace}
-\footnotesize
-\setlength{\tabcolsep}{3.6pt}
-\caption{\textbf{Summary of phenotypes reported in Results and Supplementary Figures.}
-Entries show the effects of light treatment in the specified driver/UAS-channelrhodopsin
-combination relative to genetic controls.
-$\uparrow$/$\downarrow$: direction of change. For survivorship assays, this reflects our
-interpretation of the pairwise dark and light comparisons considered together;
-elsewhere, an up/down arrow indicates the direction of the interaction term, i.e. the
-change in experimental flies relative to the change in genetic controls.
-$\downarrow$Prefer (in Arena): preferred the lit side, but less than controls did.
-$\dagger$: nominally significant, but not after Benjamini--Hochberg correction
-(where applicable; see figure legends).
-$\ddagger$: baseline survivorship advantage in the dark, lost under light.
-ns: no detectable effect.
-Confounded: control flies were also startled by the light.
-Em dash (---): not tested.
-Results below rule in FLIC cells correspond to na\"ive time points only.
-``Omics'' refers to transcriptomic data unless stated otherwise.
-In the omics rows, ``Up'' and ``Down'' list GO terms over-represented among upregulated or downregulated genes.
-Sample sizes, statistical analysis details, and p-values are given in corresponding
-figure legends.}
-\label{tab:summary}
-\begin{tabular}{@{}llccccccc@{}}
-\specialrule{0.8pt}{0pt}{0pt}
-\begin{tabular}[c]{@{}c@{}}Manipulation\end{tabular} & \begin{tabular}[c]{@{}c@{}}Sex\end{tabular} & \begin{tabular}[c]{@{}c@{}}Lifespan\end{tabular} & \begin{tabular}[c]{@{}c@{}}Con-ex\\\textit{\scriptsize na\"ive/1wk/1mo}\end{tabular} & \begin{tabular}[c]{@{}c@{}}TAG\end{tabular} & \begin{tabular}[c]{@{}c@{}}Starv.\end{tabular} & \begin{tabular}[c]{@{}c@{}}Climbing\\\textit{\scriptsize early/late}\end{tabular} & {\setlength{\arrayrulewidth}{0.2pt}\begin{tabular}[c]{@{}c@{}}FLIC\\\textit{\scriptsize na\"ive/1wk/1mo}\\[1pt]\arrayrulecolor{black!60}\hline\arrayrulecolor{black}\noalign{\vskip 1pt}\textit{\scriptsize visits/duration}\end{tabular}} & \begin{tabular}[c]{@{}c@{}}Arena\\\textit{\scriptsize 48/200\,Hz}\end{tabular} \\
-\specialrule{0.8pt}{0pt}{0pt}
-\noalign{\vskip 4pt}
-\multicolumn{9}{@{}l}{\fontsize{12}{14}\selectfont\itshape \textcolor{red!80!black}{Activation (UAS-CsChrimson, 627\,nm)}}\\
-\rule[-0.75ex]{0pt}{3.0ex}ER2        & F & $\uparrow$ & ns/ns/ns & ns & $\downarrow$ & ns/ns & {\setlength{\arrayrulewidth}{0.2pt}\begin{tabular}[c]{@{}c@{}}Avoid/ns/Avoid\\[1pt]\arrayrulecolor{black!60}\hline\arrayrulecolor{black}\noalign{\vskip 1pt}ns/$\downarrow$\end{tabular}} & Avoid/Avoid \\
-\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
-\rule[-0.75ex]{0pt}{3.0ex}           & M & $\uparrow$ & ns/ns/$\downarrow$ & $\downarrow$ & $\downarrow$$^{\ddagger}$ & ns/ns & --- & ns/ns \\
-\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
-\rule[-0.75ex]{0pt}{3.0ex}ER4d       & F & $\uparrow$ & --- & --- & --- & $\uparrow$$^{\dagger}$/ns & {\setlength{\arrayrulewidth}{0.2pt}\begin{tabular}[c]{@{}c@{}}Avoid$^{\dagger}$/Avoid/ns\\[1pt]\arrayrulecolor{black!60}\hline\arrayrulecolor{black}\noalign{\vskip 1pt}ns/$\downarrow$\end{tabular}} & $\downarrow$Prefer/ns \\
-\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
-\rule[-0.75ex]{0pt}{3.0ex}           & M & ns & --- & --- & --- & $\uparrow$$^{\dagger}$/ns & --- & Avoid/ns \\
-\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
-\rule[-0.75ex]{0pt}{3.0ex}ER2/ER4    & F & $\uparrow$ & ns/$\uparrow$$^{\dagger}$/ns & $\downarrow$ & $\downarrow$ & ns/$\uparrow$ & {\setlength{\arrayrulewidth}{0.2pt}\begin{tabular}[c]{@{}c@{}}Prefer$^{\dagger}$/ns/ns\\[1pt]\arrayrulecolor{black!60}\hline\arrayrulecolor{black}\noalign{\vskip 1pt}$\uparrow$/ns\end{tabular}} & Prefer/Prefer \\
-\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
-\rule[-0.75ex]{0pt}{3.0ex}           & M & $\uparrow$ & ns/ns/ns & $\downarrow$ & $\downarrow$$^{\ddagger}$ & ns/$\downarrow$$^{\dagger}$ & --- & Prefer/Prefer \\
-\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
-\rule[-0.75ex]{0pt}{3.0ex}Broad EB   & F & $\uparrow$ & --- & --- & --- & --- & --- & --- \\
-\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
-\rule[-0.75ex]{0pt}{3.0ex}           & M & --- & --- & --- & --- & --- & --- & --- \\
-\specialrule{0.8pt}{0pt}{0pt}
-\noalign{\vskip 4pt}
-\multicolumn{9}{@{}l}{\fontsize{12}{14}\selectfont\itshape \textcolor{green!55!black}{Inhibition (UAS-GtACR1, 530\,nm)}}\\
-\rule[-0.75ex]{0pt}{3.0ex}ER4d       & F & $\uparrow$ & --- & --- & --- & $\downarrow$$^{\dagger}$/ns & {\setlength{\arrayrulewidth}{0.2pt}\begin{tabular}[c]{@{}c@{}}confounded/---/---\\[1pt]\arrayrulecolor{black!60}\hline\arrayrulecolor{black}\noalign{\vskip 1pt}ns/ns\end{tabular}} & (40\,Hz) ns/--- \\
-\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
-\rule[-0.75ex]{0pt}{3.0ex}           & M & $\uparrow$ & --- & --- & --- & $\uparrow$/$\uparrow$ & --- & (40\,Hz) ns/--- \\
-\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
-\rule[-0.75ex]{0pt}{3.0ex}Broad EB   & F & $\uparrow$ & --- & --- & --- & ns/ns & --- & --- \\
-\arrayrulecolor{gray!40}\cline{2-9}\arrayrulecolor{black}
-\rule[-0.75ex]{0pt}{3.0ex}           & M & --- & --- & --- & --- & ns/ns & --- & --- \\
-\specialrule{0.8pt}{0pt}{0pt}
-\noalign{\vskip 4pt}
-\multicolumn{9}{@{}l}{\fontsize{12}{14}\selectfont\itshape {Omics (females only, 1 week of treatment)}}\\
-\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{\textit{\scriptsize Significant changes}} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{\textit{\scriptsize GO Biological Processes}} \\
-\cmidrule{4-9}
-\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{ER2$>$Chr, head} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{123 DEGs (53 up / 70 down)} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{\textbf{Up}: ribosome biogenesis, insulin signaling, starvation response\newline \textbf{Down}: protein folding, ER stress} \\
-\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
-\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{ER2$>$Chr, body} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{410 DEGs (229 up / 181 down); 7 of 526 shared with head} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{\textbf{Up}: V-ATPase, ion homeostasis\newline \textbf{Down}: cell cycle, DNA replication/repair} \\
-\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
-\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{ER2$>$Chr, body metabolome} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{87 metabolites (40 up / 47 down, FDR $<$ 0.05)} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{\textbf{Up}: central carbon, kynurenine\newline \textbf{Down}: nucleotides, free amino acids} \\
-\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
-\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{ER2/ER4$>$Chr, head} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{280 DEGs (198 up / 82 down)} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{\textbf{Up}: amino acid metabolism, pentose phosphate/NADPH\newline \textbf{Down}: starvation response, lipid and carbohydrate catabolism} \\
-\arrayrulecolor{gray!40}\hline\arrayrulecolor{black}
-\multicolumn{3}{@{}>{\raggedright\arraybackslash}m{4.3cm}}{ER4d$>$GtACR1, head} & \multicolumn{2}{@{}>{\raggedright\arraybackslash}m{3.6cm}}{11 interaction DEGs (2 up / 9 down)} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}m{7.6cm}@{}}{Muted heat-shock response} \\
-\specialrule{0.8pt}{0pt}{0pt}
-\end{tabular}
-\end{singlespace}
-\end{table}
 
-\clearpage
-\begin{table}[p]
-\caption{\textbf{Genes whose expression in heads was significantly altered by at least one manipulation, and their response to each manipulation.}
-Each of the 392 genes with a significant genotype $\times$ light interaction (adjusted p < 0.01) under ER2 activation, ER2/ER4 activation, or ER4d inhibition.
-For every gene, the interaction log2 fold change, unadjusted p-value, and Benjamini--Hochberg adjusted p-value are given for all three manipulations.
-Genes are grouped and ordered as in \figref{fig:seqsupp}.
-Bold indicates significance in that experiment (adjusted p < 0.01).
-\textit{Pkn} is listed in the ER4d inhibition group and was also differentially expressed under ER2/ER4 activation.
-NM, not detected in that experiment. NA, no adjusted p-value was assigned by DESeq2's independent filtering.
-Provided as a separate spreadsheet file.}
-\label{tab:seqcomp}
-\end{table}
