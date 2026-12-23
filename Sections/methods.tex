@@ -3,7 +3,7 @@
 \subsection*{Fly stocks and husbandry}
 
 Eggs were collected from grape juice agar as described in Gendron et al., 2023, and 32 $\mu$L of eggs were aliquoted into bottles containing 25--50 mL of CT larval growth medium \citep{skorupa2008}. 
-Channelrhodopsin-expressing flies and their genetic controls were reared and maintained in dim 12:12 light:dark conditions at 25$^{\circ}$ C and 60\% humidity.
+Channelrhodopsin-expressing flies and their genetic controls were reared and maintained in dim 12:12 LD conditions at 25$^{\circ}$ C and 60\% humidity.
 Unless otherwise specified, flies were collected 0--1 days after eclosion, transferred to 10\% sucrose/10\% yeast (SY10) medium, and allowed to mate for 2--3 days.
 Mated flies were then sorted by sex onto all-trans retinal (500 $\mu$M ATR) SY10 medium, 20/vial, under brief CO\textsubscript{2} anesthesia. 
 Adult flies were flipped onto fresh food every 2--3 days until completion of experiments.
@@ -124,7 +124,7 @@ Flies were assayed by the Fly Liquid-food Interaction Counter (FLIC) developed b
 Two-choice FLIC Drosophila Feeding Monitors (DFMs, Sable Systems International, model DFMV3) were used, with one well containing 10\% sucrose (w/v) in DI water and the other containing DI water alone. 
 Each DFM contained 6 chambers, and genotypes were mixed within DFMs, although 2- or 3-way yoked pairing was maintained across neighboring chambers.
 Flies were anesthetized on a cold pad, aspirated into chambers, and given a few minutes to recover before recording began. 
-Feeding interactions were defined as described previously \citep{ro2014}, and recorded for 6 hours between ZT 3 and 11 to avoid crepuscular feeding peaks. 
+Sucrose and water well interactions were defined as described previously \citep{ro2014}, and recorded for 6 hours between ZT 3 and 11 to avoid crepuscular feeding peaks. 
 DFMs were staged in enclosed environments maintained at 25$^{\circ}$ C.
 
 Flies were allowed to mate for 2--6 days before sorting onto ATR, and started light treatment (or aging in dark box) at 3--7 days post-eclosion. 
@@ -136,7 +136,8 @@ Data were pooled from three replicates and analyzed using R code developed in-ho
 Flies with no feeding signal, or whose baseline signal was unstable, were omitted from analysis. 
 If a ``trigger'' fly engaged in 0 sucrose well interactions, both it and its yoked control were omitted from analysis. 
 Sucrose interaction p-values were derived from the genotype $\times$ linkage (where linkage = trigger fly or yoked control) interaction term of a linear mixed model (Interactions $\sim$ Genotype * Linkage + (1|Group), lmer) with yoked pairs modeled as a random intercept.
-Events and median durations were analyzed similarly. Events were grouped using a 1 sec event gap.
+Events and median durations were analyzed similarly. 
+Events were grouped using a 1 sec event gap.
 Benjamini--Hochberg FDR correction was applied within each driver and across interaction time points. 
 
 \subsection*{Place preference assays}
@@ -183,6 +184,7 @@ Rather than retaining the most statistically significant term in each cluster, w
 
 To compare manipulations gene by gene, we used the genotype $\times$ light interaction of each gene, estimated separately within each experiment with the model described above. 
 For these comparisons, the raw counts of each experiment were refitted in Python using PyDESeq2 (v. 0.5.2) \citep{muzellec2023} with the same pre-filter and model, which reproduced the log2 fold changes obtained with DESeq2. 
+\eh{Differentially expressed genes were those identified in the DESeq2 analysis described above; the PyDESeq2 estimates were used only for the comparisons between experiments.} 
 For the genes that were differentially expressed under one manipulation (padj < 0.01), we compared their interaction log2 fold changes with those of the same genes in each of the other experiments, using the Pearson correlation coefficient and the percentage of genes that changed in the same direction. 
 Because co-regulated genes are not independent, we tested whether this percentage differed from 50\% by permutation. 
 A linear model with one mean for each combination of genotype and light condition was fitted to the log2-transformed normalized counts of the second experiment, and its residuals were permuted across the 20 samples 5,000 times, which preserves the correlations among genes while removing treatment effects. 

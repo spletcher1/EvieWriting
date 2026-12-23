@@ -1,5 +1,5 @@
 \title{\textit{Drosophila} ellipsoid body ring neurons instruct distinct internal states that remodel physiology and extend lifespan}
-\author{Evelynn I. Henry\textsuperscript{1,*}, Tahrim S. Choudhury\textsuperscript{2}, Tuhin S. Chakraborty\textsuperscript{3}, Christi M. Gendron\textsuperscript{3},  \\ Scott D. Pletcher\textsuperscript{3}}
+\author{Evelynn I. Henry\textsuperscript{1,*}, Tahrim A. Choudhury\textsuperscript{2}, Tuhin S. Chakraborty\textsuperscript{3}, Christi M. Gendron\textsuperscript{3},  \\ Scott D. Pletcher\textsuperscript{3}}
 \date{} % keep if you want to suppress date
 
 \maketitle
@@ -15,7 +15,8 @@ Little is known, however, about the nature of the brain's involvement in aging o
 A neural locus shown to influence aging in multiple contexts would offer a promising proof of this concept. Our lab has identified one such locus in the ellipsoid body (EB), a neuropil in the Drosophila brain. The EB, whose diverse functions include behavioral regulation, sensory integration, and memory formation, is a component of the central complex (CX), a region functionally and structurally analogous to the mammalian basal ganglia (BG). 
 We have found that manipulation of EB activity reverses the deleterious effects of multiple stressful environmental conditions and increases lifespan. Our data indicate that ER2 and ER4 ring neurons in the EB are particularly influential in modulating these phenotypes. 
 We have discovered that direct manipulation of ER2 and ER4 neurons is sufficient to extend lifespan, potentially via insulin-like signaling and other known aging pathways. 
-These manipulations establish distinct metabolic and transcriptional profiles and are experienced with opposing valence, suggesting that differential circuit recruitment establishes distinct internal states. 
+These manipulations establish distinct metabolic and transcriptional profiles and are experienced with opposing valence, suggesting that differential circuit recruitment establishes distinct internal states.
+We use "internal state" to mean a pattern of nervous system activity that can direct downstream changes in lifespan, gene expression, metabolism, physiology, or behavior.  
 Whether these states engage distinct aging-related pathways or converge on shared peripheral mechanisms remains under investigation. 
 We expect that a deeper understanding of how this neural integration center interfaces with conserved pathways will reveal broadly applicable principles underlying neural control of aging. 
 Given the functional homology between the CX and mammalian BG, we expect these findings to provide a starting point for identifying similar mechanisms in mammalian brains.
@@ -24,9 +25,9 @@ Given the functional homology between the CX and mammalian BG, we expect these f
 
 Over the past several decades, research across diverse model organisms, from yeast and nematodes to flies and mammals, has revealed that the rate of aging is not fixed and can be modulated by genetic, environmental, and pharmacological interventions \citep{gems2013}. 
 Remarkably, many of the molecular pathways that regulate lifespan are highly conserved, suggesting that fundamental mechanisms of aging may be shared across taxa \citep{lopez-otin2013}.
-While much of aging research has involved direct perturbation of these conserved pathways, an intriguing dimension of aging biology was revealed by the discovery that sensory perception can modulate lifespan even in the absence of the behavioral interactions typically associated with the perceived stimulus \citep{pontillo2025, gendron2020, miller2020, garratt2022}. 
-Studies in the nematode worm, \textit{Caenorhabditis elegans}, and the vinegar fly, \textit{Drosophila melanogaster}, have shown that sensory cues involving food, mates, and even the presence of dead conspecifics can initiate physiological changes that influence rates of aging \citep{gendron2014, chakraborty2019, libert2007, hernandez-lima2025, miller2022}. 
-These effects are mediated by neuronal circuits that carry input from sensory neurons to deeper regions of nervous system, ultimately engaging conserved signaling pathways that influence metabolism and longevity \citep{chakraborty2019, miller2020, miller2022}. 
+While much of aging research has involved direct perturbation of these conserved pathways, an intriguing dimension of aging biology was revealed by the discovery that sensory perception can modulate lifespan \citep{pontillo2025, gendron2020, miller2020, garratt2022}. 
+Studies in nematodes, flies, and mice have shown that sensory cues from the same or opposite sex, food, or dead conspecifics can initiate physiological changes that influence rates of aging \citep{gendron2014, chakraborty2019, libert2007, hernandez-lima2025, miller2022, garratt2022}. 
+\hl{This information is relayed from sensory neurons to the rest of the nervous system, where conserved signaling systems, including serotonin and dopamine...}  \eh{This needs to be changed (see yellow attempt); still too close to Tuhin's: These effects are mediated by neuronal circuits that relay information from sensory neurons to deeper regions of nervous system, ultimately engaging conserved signaling pathways that influence metabolism and longevity \citep{chakraborty2019, miller2020, miller2022}. 
 
 In certain instances, sensory perception has been shown to modulate lifespan through the internal and motivational states that it influences. 
 For example, the neuropeptide F system, homologous to mammalian neuropeptide Y, is a component of reward- and stress-related processing, and its activation can reduce starvation resistance and shorten lifespan \citep{ryvkin2024, gendron2014}.
@@ -34,12 +35,13 @@ Sensory perception of potential mates shortens lifespan in male flies through ci
 Insatiable hunger also slows aging, despite promoting behaviors normally associated with decreased lifespan \citep{weaver2023a}. 
 These observations indicate that identifying the neural circuits that interpret and integrate sensory inputs, as well as how they generate conserved internal states that direct physiological outcomes, may provide new insight into healthy aging.
 
-In \textit{Drosophila}, one neural substrate has recently emerged as a strong candidate for such an interpretive center: the ellipsoid body (EB). 
+In \textit{Drosophila melanogaster}, one neural substrate has recently emerged as a strong candidate for such an interpretive center: the ellipsoid body (EB). 
 The EB resides within the central complex, a region that shares functional and organizational homology with the mammalian basal ganglia \citep{strausfeld2013}. 
 The EB is subdivided into concentric domains innervated by several classes of ring neurons (termed ``ER'' neurons) that process visual, thermal, mechanosensory, and circadian information to drive behavioral outputs \citep{hulse2021, buhl2021, yan2023}. 
 Additional roles for EB ring neuron classes involve locomotor control, sleep, visual memory, and state-dependent action selection, suggesting that it is well-positioned to link myriad sensory representations to organismal state \citep{ofstad2011, yan2023, buhl2021, kottler2019}.
-Recent work has implicated this structure in aging biology.
-Exposure of flies to dead conspecifics, termed ``death perception,'' reduces fat stores, lowers starvation resistance, and shortens lifespan. This shortevity phenotype requires visual function and serotonin signaling through 5-HT$_{2A}$-expressing ER2 and ER4 neurons \citep{chakraborty2019}.
+Recent work has implicated this structure in the regulation of lifespan.
+Exposure of flies to dead conspecifics, termed ``death perception,'' impairs health and shortens lifespan. 
+This shortevity phenotype requires serotonin signaling through 5-HT$_{2A}$-expressing ER2 and ER4 neurons \citep{chakraborty2019, gendron2023}.
 Insulin-like peptides, as well as the insulin-responsive transcription factor dFOXO, are required for aging effects of death perception, suggesting that EB ring neurons interface with conserved metabolic pathways implicated in lifespan control \citep{gendron2023}. 
 
 The extent to which the results in \textit{Drosophila} may illuminate similar processes in other taxa may hinge on the nature of the EB's role in influencing health-related outcomes. 

@@ -2,6 +2,8 @@
 
 \subsection*{Manipulating ER2 and ER4 neurons in the ellipsoid body extends fly lifespan}
 
+\hl{Put this somewhere: Phenotypes across all drivers, sexes, and assays reported here and in the supplementary figures are summarized in \mbox{\tabref{tab:summary}}.}
+
 To determine if the activity of ellipsoid body ring neurons is capable of modulating lifespan, we performed a series of experiments in which the activity of EB neurons was manipulated, with the following considerations informing our experimental design. 
 First, we sought to eliminate potential developmental effects and to restrict neuronal manipulations to adults with a developed central complex \citep{lovick2017}. 
 Second, we wanted to avoid tools that require introducing confounding factors, such as high temperatures, which can significantly affect lifespan and obscure treatment effects on aging \citep{miquel1976}. 
@@ -11,7 +13,6 @@ To assay lifespans, we housed flies in custom optogenetic rigs with programmable
 Unless otherwise noted, flies in all treatment paradigms were exposed to light activation (40 Hz, 32\% duty cycle) during ZT 0--12 of a 12:12 light:dark (12:12 LD) cycle, beginning at 3 days post-eclosion and continuing throughout adulthood, promoting a normal circadian rhythm and restricting neuronal manipulations to periods when flies would typically be alert and interacting with their environment (\figref{fig:lifespanfig}A).
 Flies were otherwise maintained using standard husbandry conditions \citep{linford2013}. 
 In all cases, GAL4-only flies were used as genetic controls (GAL4 parent crossed to the same white Canton-S stock used for backcrossing UAS-channelrhodopsin lines).
-\hl{Phenotypes across all drivers, sexes, and assays reported here and in the supplementary figures are summarized in \mbox{\tabref{tab:summary}}.}
 
 We focused our investigation on ER2 and ER4 neurons, with particular emphasis on the ER4d subpopulation, as these are required for the perception of dead conspecifics to modulate lifespan \citep{gendron2023} and for food perception to enhance starvation resistance \citep{luo2021}. 
 When flies expressing UAS-CsChrimson \citep{klapoetke2014} in ER2 neurons (ER2>Chr) were exposed to red light during subjective day, we observed a significantly extended lifespan in both females and males compared to siblings aged in the dark (\figref{fig:lifespanfig}B). 
@@ -57,9 +58,9 @@ Downregulated genes were enriched for protein folding and ER stress response pat
 These results demonstrate that activation of ER2 neurons produces a distinct transcriptional response in the head. Because enrichment of a GO term among up- or downregulated genes does not by itself show that the corresponding process is more or less active, we interpret these terms through individual genes whose regulation is understood. 
 Notably, many of the differentially-expressed genes have been implicated in aging biology, with several known to modulate aging directly. 
 For example, the seven ``response to starvation'' genes induced by ER2 activation were \textit{Adgf-A}, \textit{foxo}, \textit{Ilp6}, \textit{Thor} (encoding d4E-BP), \textit{Myc}, \textit{Kr-h1}, and \textit{InR}. 
-\textit{Thor} and \textit{InR} are commonly induced when insulin signaling is low \citep{puig2003,junger2003,puig2005}\citep{partridge2010}. 
+\textit{Thor} and \textit{InR} are commonly induced when insulin signaling is low \citep{puig2003,junger2003,puig2005,partridge2010}. 
 We also observed upregulation of the autophagy-related gene \textit{Atg101} \citep{guo2019} and higher levels of \textit{Cbs}, which encodes the rate-limiting enzyme in the transsulfuration pathway and increases lifespan \citep{kabil2011}, whereas \textit{ImpL2}, an IIS antagonist which has been linked to lifespan extension \citep{alic2011}, was downregulated. 
-Together, these results demonstrate that short-term, part-time activation (12L/12D) of a few dozen ER2 neurons drives significant changes in the expression of genes annotated to multiple aging-, nutrient-, and stress-response pathways. 
+Together, these results demonstrate that short-term, part-time activation (12:12 LD) of a few dozen ER2 neurons drives significant changes in the expression of genes annotated to multiple aging-, nutrient-, and stress-response pathways. 
 
 Following one week of ER4d silencing, far fewer changes in gene expression could be attributed to ER4d inhibition (\figref{fig:seqfig}D), although such changes were likely masked by remarkably potent independent effects of green light exposure. 
 As observed for the ER2 data, sample-based clustering grouped biological replicates as more closely related to each other than to samples from all other treatments, demonstrating reproducibility. 
@@ -79,8 +80,8 @@ In contrast to ER2 activation alone, the ``response to starvation'' GO term was 
 Of the seven ``response to starvation'' genes induced by ER2 activation, however, only \textit{Thor} changed significantly in the opposite direction under ER2/ER4 activation, so the enrichment of this term among genes repressed by ER2/ER4 activation rests largely on different genes. 
 Genes annotated to lipid and carbohydrate catabolism were also over-represented among downregulated genes.
 
-To compare the three manipulations directly, we asked how the genes whose expression was significantly altered by one manipulation were affected by the other two, using the genotype $\times$ light interaction terms estimated within each experiment (\figref{fig:seqsupp}; Table~SX). 
-Fold changes of the 123 genes whose expression was altered by ER2 activation were uncorrelated with the fold changes of those genes following ER2/ER4 activation and also following ER4d inhibition (r = 0.07 and 0.05). The same was true of the 280 genes altered by ER2/ER4 activation (r = $-$0.10 under ER2 activation and 0.07 under ER4d inhibition). 
+To compare the three manipulations directly, we asked how the genes whose expression was significantly altered by one manipulation were affected by the other two, using the genotype $\times$ light interaction terms estimated within each experiment (\figref{fig:seqsupp}; \tabref{tab:seqcomp}). 
+Fold changes of the 123 genes whose expression was altered by ER2 activation were uncorrelated with the fold changes of those genes following ER2/ER4 activation and also following ER4d inhibition (r = 0.07 and 0.05, respectively). The same was true of the 280 genes altered by ER2/ER4 activation (r = $-$0.10 under ER2 activation and 0.07 under ER4d inhibition). 
 For each comparison, 41--59\% of genes changed in the same direction, which is statistically indistinguishable from the 50\% expected by chance (permutation test, p = 0.44--0.96). 
 This conclusion does not depend on selecting genes by significance. Across all of the roughly 10,400 genes measured in both activation experiments, standardized interaction effects were also uncorrelated (r = $-$0.10, within the range of $-$0.18 to 0.19 obtained by permutation), and they were also uncorrelated when ER4d inhibition was compared with ER2 activation (r = 0.03) and with ER2/ER4 activation (r = $-$0.06). 
 Our results are unlikely to reflect low statistical power, because the same comparison detected shared effects where they should exist. The response to red light in control flies, which do not express CsChrimson, was positively correlated between the two red-light experiments (r = 0.52 and 0.40), with 80--84\% of light-responsive genes changing in the same direction. 

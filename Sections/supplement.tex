@@ -104,6 +104,24 @@ n gives the range of sample sizes across the four groups of each cohort.}
 \clearpage
 \begin{figure}[p]
 \centering
+\includegraphics[width=\textwidth,height=.9\textheight,keepaspectratio]{Figs/Seq_Supp.pdf}
+\caption{\textbf{ER2 activation, ER2/ER4 activation, and ER4d inhibition produce distinct transcriptional responses in the head.} 
+Bulk RNA-seq data from whole heads of female flies treated with light for 1 week. 
+Ten heads were collected per sample. 
+Heatmap shows the genotype $\times$ light interaction (log2 fold change) term following each manipulation (columns) for the 392 genes that were differentially expressed under at least one manipulation (rows; FDR < 0.01, Benjamini--Hochberg correction). 
+Genes are grouped by the manipulation under which they were differentially expressed: ER2 activation only (n = 102), both ER2 and ER2/ER4 activation (n = 21), ER2/ER4 activation only (n = 258), and ER4d inhibition (n = 11, one of which was also differentially expressed under ER2/ER4 activation). 
+Although it is not shown, one gene that was differentially expressed under ER2/ER4 activation was also in the ER4d inhibition group.
+Within each group, genes are ordered from the largest increase to the largest decrease in expression following the respective manipulation. 
+Gray bars indicate genes whose transcriptions were not detected in an experiment. 
+Genes that were differentially expressed under one manipulation showed no consistent change under the others, and 15 of the 21 genes shared by the two activation paradigms changed in opposite directions. 
+Values for each gene are given in \tabref{tab:seqcomp}. 
+}
+\label{fig:seqsupp}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
 \includegraphics[width=\textwidth,height=.9\textheight,keepaspectratio]{Figs/DDrop_Supp.pdf}
 \caption{\textbf{ER4d inhibition improves male climbing ability, but ER4d activation and broader EB inhibition have no effect in either sex.} 
 Height reached by 9 sec after drop (top plots of each panel) and total up distance climbed in 30 sec after drop (bottom plots). 
@@ -193,7 +211,7 @@ Confounded: control flies were also startled by the light.
 Em dash (---): not tested.
 Results below rule in FLIC cells correspond to na\"ive time points only.
 ``Omics'' refers to transcriptomic data unless stated otherwise.
-In the omics rows, ``up'' and ``down'' list GO terms over-represented among upregulated or downregulated genes.
+In the omics rows, ``Up'' and ``Down'' list GO terms over-represented among upregulated or downregulated genes.
 Sample sizes, statistical analysis details, and p-values are given in corresponding
 figure legends.}
 \label{tab:summary}
@@ -245,4 +263,17 @@ figure legends.}
 \specialrule{0.8pt}{0pt}{0pt}
 \end{tabular}
 \end{singlespace}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{\textbf{Genes whose expression in heads was significantly altered by at least one manipulation, and their response to each manipulation.}
+Each of the 392 genes with a significant genotype $\times$ light interaction (adjusted p < 0.01) under ER2 activation, ER2/ER4 activation, or ER4d inhibition.
+For every gene, the interaction log2 fold change, unadjusted p-value, and Benjamini--Hochberg adjusted p-value are given for all three manipulations.
+Genes are grouped and ordered as in \figref{fig:seqsupp}.
+Bold indicates significance in that experiment (adjusted p < 0.01).
+\textit{Pkn} is listed in the ER4d inhibition group and was also differentially expressed under ER2/ER4 activation.
+NM, not detected in that experiment. NA, no adjusted p-value was assigned by DESeq2's independent filtering.
+Provided as a separate spreadsheet file.}
+\label{tab:seqcomp}
 \end{table}
