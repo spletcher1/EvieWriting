@@ -184,6 +184,7 @@ Rather than retaining the most statistically significant term in each cluster, w
 
 To compare manipulations gene by gene, we used the genotype $\times$ light interaction of each gene, estimated separately within each experiment with the model described above. 
 For these comparisons, the raw counts of each experiment were refitted in Python using PyDESeq2 (v. 0.5.2) \citep{muzellec2023} with the same pre-filter and model, which reproduced the log2 fold changes obtained with DESeq2. 
+Genes were matched across experiments by FlyBase ID. Because the ER2/ER4 activation experiment was quantified with a later annotation release than the other experiments, 42 genes whose FlyBase ID differed between the two releases were matched by gene name or annotation symbol before comparison. 
 \eh{Differentially expressed genes were those identified in the DESeq2 analysis described above; the PyDESeq2 estimates were used only for the comparisons between experiments.} 
 For the genes that were differentially expressed under one manipulation (padj < 0.01), we compared their interaction log2 fold changes with those of the same genes in each of the other experiments, using the Pearson correlation coefficient and the percentage of genes that changed in the same direction. 
 Because co-regulated genes are not independent, we tested whether this percentage differed from 50\% by permutation. 
